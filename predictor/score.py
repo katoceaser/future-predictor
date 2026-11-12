@@ -27,6 +27,12 @@ def pairs(facts, start):
     return [(years[start], years[start + 2]) for years in facts.values() if start in years and start + 2 in years]
 
 
+def peer_pairs(facts, start):
+    """(before, after, adoption share among other pages at `start`) for each page seen at both ends."""
+    return [(years[start], years[start + 2], methods.adoption(facts, start, exclude=pid)[0])
+            for pid, years in facts.items() if start in years and start + 2 in years]
+
+
 def mark(forecasts, truth, before):
     """Brier score (0 is perfect, 0.25 is a coin flip) overall and by group, and how changes were handled."""
     rows = {}
@@ -52,22 +58,31 @@ def backtest(models):
     truth = {page['id']: facts[page['id']][2026] for page in test}
     before = {page['id']: facts[page['id']][2024] for page in test}
 
+    peer_rate = methods.fit_peer(peer_pairs(facts, 2020) + peer_pairs(facts, 2022))
+    shares = {p: methods.adoption(facts, 2024, exclude=p) for p in before}
+
     entries = {
         'No change (baseline)': {p: methods.persistence(now) for p, now in before.items()},
         'Trend from 2020-2024': {p: methods.trend(rates, now) for p, now in before.items()},
+        'Trend + peer adoption': {p: methods.peer(peer_rate, now, shares[p][0]) for p, now in before.items()},
     }
-    for model in models:
+    for spec in models:
+        model, _, extra = spec.partition('+')
+        with_evidence = extra == 'evidence'
         answers = {}
         for page in test:
             pid = page['id']
-            print(f'{model}: {pid}', flush=True)
+            print(f'{spec}: {pid}', flush=True)
             try:
-                answers[pid] = methods.ask_model(model, page, 2024, facts[pid].get(2022), before[pid], excerpts[pid, 2024])
+                answers[pid] = methods.ask_model(model, page, 2024, facts[pid].get(2022), before[pid], excerpts[pid, 2024],
+                                                 evidence=shares[pid] if with_evidence else None)
             except Exception as error:  # one bad reply must not lose a long run
                 print(f'   failed: {error}', flush=True)
         if len(answers) == len(test):
-            entries[f'Model {model}'] = answers
-            entries[f'Trend + {model}'] = {p: {f: (answers[p][f] + entries['Trend from 2020-2024'][p][f]) / 2
+            name = model + (' with peer evidence' if with_evidence else '')
+            base = 'Trend + peer adoption' if with_evidence else 'Trend from 2020-2024'
+            entries[f'Model {name}'] = answers
+            entries[f'{base} + {name}'] = {p: {f: (answers[p][f] + entries[base][p][f]) / 2
                                                for f in answers[p]} for p in answers}
         else:
             print(f'{model}: left off the scoreboard, {len(test) - len(answers)} pages failed')

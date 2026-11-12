@@ -39,17 +39,64 @@ def trend(rates, now):
     return {fid: rates[fid, value] for fid, value in now.items()}
 
 
-def ask_model(model, page, year, earlier, now, excerpt):
-    """One call per page: the model sees the page as it stood in `year` and its state two years earlier."""
-    path = CACHE / model.replace(':', '_').replace('/', '_') / f"{page['id']}-{year}.json"
+def adoption(facts_by_page, year, exclude):
+    """Share of the other pages for which each fact was true in `year`, and its share two years before.
+    Built only from snapshots dated `year` or earlier, so it carries no knowledge of the outcome."""
+    def share(y):
+        rows = [years[y] for pid, years in facts_by_page.items() if pid != exclude and y in years]
+        return {fid: sum(r[fid] for r in rows) / len(rows) for fid in LABEL} if rows else None
+    return share(year), share(year - 2)
+
+
+def fit_peer(transitions_with_share, bins=(0.0, 0.1, 0.25, 0.5, 0.75, 1.01), strength=4.0):
+    """Like fit_trend, but rates also depend on how widely the fact was already adopted by other pages.
+    Features spread: a fact most peers have is more likely to be switched on."""
+    def bin_of(p):
+        return next(i for i in range(len(bins) - 1) if p < bins[i + 1])
+    counts = {}
+    for before, after, share in transitions_with_share:
+        for fid in before:
+            for key in ((fid, before[fid], bin_of(share[fid])), (GROUP[fid], before[fid], bin_of(share[fid])), ('all', before[fid], bin_of(share[fid]))):
+                seen = counts.setdefault(key, [0, 0])
+                seen[0] += after[fid]
+                seen[1] += 1
+
+    def rate(fid, state, share):
+        b = bin_of(share)
+        on, total = counts.get(('all', state, b), (0, 0))
+        prior = (on + (1.0 if state else 0.0)) / (total + 1.0)
+        on, total = counts.get((GROUP[fid], state, b), (0, 0))
+        prior = (on + strength * prior) / (total + strength)
+        on, total = counts.get((fid, state, b), (0, 0))
+        return (on + strength * prior) / (total + strength)
+    return rate
+
+
+def peer(rate, now, share):
+    return {fid: rate(fid, value, share[fid]) for fid, value in now.items()}
+
+
+def ask_model(model, page, year, earlier, now, excerpt, evidence=None):
+    """One call per page: the model sees the page as it stood in `year` and its state two years earlier.
+    With `evidence`, it also sees how widely each fact was adopted across other pages then and two years before."""
+    variant = model.replace(':', '_').replace('/', '_') + ('-evidence' if evidence else '')
+    path = CACHE / variant / f"{page['id']}-{year}.json"
     if path.exists():
         return json.loads(path.read_text())
     facts = [{'id': fid, 'statement': LABEL[fid],
               f'true_in_{year - 2}': None if earlier is None else bool(earlier[fid]),
               f'true_in_{year}': bool(now[fid])} for fid in now]
+    if evidence:
+        share, before = evidence
+        for row in facts:
+            row[f'share_of_other_sites_true_in_{year}'] = round(share[row['id']], 2)
+            if before:
+                row[f'share_of_other_sites_true_in_{year - 2}'] = round(before[row['id']], 2)
     system = (f'You forecast how web pages change. It is November {year}. For the page described, estimate for each '
               f'statement the probability (0 to 1) that it will be true of the same page in November {year + 2}. '
               'Most facts persist, so move away from the current state only when you have a reason. '
+              + ('Where given, the share of other sites with the same fact, now and two years ago, shows what is spreading '
+                 'or fading across the web. ' if evidence else '') +
               'Return JSON mapping every statement id to a probability.')
     user = json.dumps({'page': page['url'], f'title_in_{year}': excerpt['title'],
                        f'opening_text_in_{year}': excerpt['text'], 'statements': facts})
