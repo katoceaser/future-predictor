@@ -1,0 +1,7448 @@
+{
+ "made": "2026-11-12",
+ "target": "2028-11",
+ "model": "gemma4:26b",
+ "methods": {
+  "trend": "trend from 2020-2026",
+  "model": "gemma4:26b",
+  "blend": "mean of trend and model"
+ },
+ "pages": {
+  "github-playwright": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 0.9,
+    "blend": 0.843
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": true,
+    "trend": 0.875,
+    "model": 1.0,
+    "blend": 0.937
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": true,
+    "trend": 0.9,
+    "model": 0.95,
+    "blend": 0.925
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": true,
+    "trend": 0.819,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 1.0,
+    "blend": 0.979
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 1.0,
+    "blend": 0.982
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": false,
+    "trend": 0.141,
+    "model": 0.1,
+    "blend": 0.12
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": false,
+    "trend": 0.131,
+    "model": 0.1,
+    "blend": 0.116
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.05,
+    "blend": 0.085
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.05,
+    "blend": 0.049
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 1.0,
+    "blend": 0.959
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 1.0,
+    "blend": 0.995
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": true,
+    "trend": 0.881,
+    "model": 1.0,
+    "blend": 0.94
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.05,
+    "blend": 0.081
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.05,
+    "blend": 0.074
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.95,
+    "blend": 0.882
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": true,
+    "trend": 0.809,
+    "model": 0.5,
+    "blend": 0.654
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.05,
+    "blend": 0.068
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": true,
+    "trend": 0.974,
+    "model": 1.0,
+    "blend": 0.987
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.1,
+    "blend": 0.128
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": true,
+    "trend": 0.863,
+    "model": 0.9,
+    "blend": 0.881
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": false,
+    "trend": 0.283,
+    "model": 0.4,
+    "blend": 0.341
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 1.0,
+    "blend": 0.968
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": false,
+    "trend": 0.334,
+    "model": 0.3,
+    "blend": 0.317
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.95,
+    "blend": 0.913
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": true,
+    "trend": 0.883,
+    "model": 0.9,
+    "blend": 0.891
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": false,
+    "trend": 0.21,
+    "model": 0.4,
+    "blend": 0.305
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.95,
+    "blend": 0.942
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 1.0,
+    "blend": 0.968
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.4,
+    "blend": 0.24
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.05,
+    "blend": 0.092
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": false,
+    "trend": 0.213,
+    "model": 0.3,
+    "blend": 0.257
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.05,
+    "blend": 0.068
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 1.0,
+    "blend": 0.974
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.95,
+    "blend": 0.942
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 1.0,
+    "blend": 0.949
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": false,
+    "trend": 0.453,
+    "model": 0.8,
+    "blend": 0.626
+   }
+  ],
+  "github-home": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 0.95,
+    "blend": 0.868
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": true,
+    "trend": 0.875,
+    "model": 1.0,
+    "blend": 0.937
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": true,
+    "trend": 0.9,
+    "model": 1.0,
+    "blend": 0.95
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": true,
+    "trend": 0.819,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 1.0,
+    "blend": 0.979
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 1.0,
+    "blend": 0.982
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": true,
+    "trend": 0.779,
+    "model": 0.9,
+    "blend": 0.84
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": false,
+    "trend": 0.131,
+    "model": 0.1,
+    "blend": 0.116
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": true,
+    "trend": 0.725,
+    "model": 1.0,
+    "blend": 0.862
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": true,
+    "trend": 0.55,
+    "model": 0.8,
+    "blend": 0.675
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 1.0,
+    "blend": 0.959
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 1.0,
+    "blend": 0.995
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": true,
+    "trend": 0.881,
+    "model": 1.0,
+    "blend": 0.94
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.3,
+    "blend": 0.206
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": true,
+    "trend": 0.763,
+    "model": 0.9,
+    "blend": 0.831
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.95,
+    "blend": 0.882
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": false,
+    "trend": 0.199,
+    "model": 0.4,
+    "blend": 0.3
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.2,
+    "blend": 0.143
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": true,
+    "trend": 0.974,
+    "model": 1.0,
+    "blend": 0.987
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": true,
+    "trend": 0.673,
+    "model": 0.7,
+    "blend": 0.686
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": false,
+    "trend": 0.343,
+    "model": 0.4,
+    "blend": 0.372
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.95,
+    "blend": 0.94
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 1.0,
+    "blend": 0.968
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": false,
+    "trend": 0.334,
+    "model": 0.5,
+    "blend": 0.417
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.9,
+    "blend": 0.888
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": true,
+    "trend": 0.883,
+    "model": 0.9,
+    "blend": 0.891
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": false,
+    "trend": 0.21,
+    "model": 0.5,
+    "blend": 0.355
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.95,
+    "blend": 0.942
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.6,
+    "blend": 0.34
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.1,
+    "blend": 0.117
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": true,
+    "trend": 0.737,
+    "model": 1.0,
+    "blend": 0.869
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": true,
+    "trend": 0.609,
+    "model": 0.7,
+    "blend": 0.654
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 1.0,
+    "blend": 0.974
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.9,
+    "blend": 0.917
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 1.0,
+    "blend": 0.949
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 1.0,
+    "blend": 0.932
+   }
+  ],
+  "stripe": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 0.95,
+    "blend": 0.868
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.4,
+    "blend": 0.261
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": true,
+    "trend": 0.9,
+    "model": 1.0,
+    "blend": 0.95
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.2,
+    "blend": 0.222
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 1.0,
+    "blend": 0.979
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 1.0,
+    "blend": 0.982
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": false,
+    "trend": 0.141,
+    "model": 0.1,
+    "blend": 0.12
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": true,
+    "trend": 0.854,
+    "model": 1.0,
+    "blend": 0.927
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.05,
+    "blend": 0.085
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": true,
+    "trend": 0.55,
+    "model": 0.9,
+    "blend": 0.725
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 1.0,
+    "blend": 0.959
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 0.8,
+    "blend": 0.895
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": true,
+    "trend": 0.881,
+    "model": 0.9,
+    "blend": 0.89
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": true,
+    "trend": 0.718,
+    "model": 0.9,
+    "blend": 0.809
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": true,
+    "trend": 0.763,
+    "model": 0.8,
+    "blend": 0.781
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.95,
+    "blend": 0.882
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": true,
+    "trend": 0.809,
+    "model": 0.8,
+    "blend": 0.804
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.1,
+    "blend": 0.093
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": false,
+    "trend": 0.25,
+    "model": 0.9,
+    "blend": 0.575
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.5,
+    "blend": 0.328
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": true,
+    "trend": 0.863,
+    "model": 0.9,
+    "blend": 0.881
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.95,
+    "blend": 0.94
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": true,
+    "trend": 0.574,
+    "model": 0.95,
+    "blend": 0.762
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.9,
+    "blend": 0.888
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": false,
+    "trend": 0.237,
+    "model": 0.5,
+    "blend": 0.369
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.95,
+    "blend": 0.932
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.9,
+    "blend": 0.917
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": true,
+    "trend": 0.896,
+    "model": 0.8,
+    "blend": 0.848
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.1,
+    "blend": 0.117
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": true,
+    "trend": 0.737,
+    "model": 1.0,
+    "blend": 0.869
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": true,
+    "trend": 0.609,
+    "model": 0.8,
+    "blend": 0.704
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 1.0,
+    "blend": 0.974
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.8,
+    "blend": 0.867
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 1.0,
+    "blend": 0.949
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 1.0,
+    "blend": 0.932
+   }
+  ],
+  "vercel": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 1.0,
+    "blend": 0.893
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.3,
+    "blend": 0.211
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": true,
+    "trend": 0.9,
+    "model": 1.0,
+    "blend": 0.95
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": true,
+    "trend": 0.819,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 1.0,
+    "blend": 0.979
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 1.0,
+    "blend": 0.982
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": false,
+    "trend": 0.141,
+    "model": 0.1,
+    "blend": 0.12
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": true,
+    "trend": 0.854,
+    "model": 1.0,
+    "blend": 0.927
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": true,
+    "trend": 0.725,
+    "model": 1.0,
+    "blend": 0.862
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.2,
+    "blend": 0.124
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 1.0,
+    "blend": 0.959
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 1.0,
+    "blend": 0.995
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": true,
+    "trend": 0.881,
+    "model": 1.0,
+    "blend": 0.94
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.05,
+    "blend": 0.081
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.2,
+    "blend": 0.149
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": false,
+    "trend": 0.418,
+    "model": 0.3,
+    "blend": 0.359
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": true,
+    "trend": 0.809,
+    "model": 1.0,
+    "blend": 0.904
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": true,
+    "trend": 0.848,
+    "model": 0.9,
+    "blend": 0.874
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": true,
+    "trend": 0.974,
+    "model": 1.0,
+    "blend": 0.987
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.4,
+    "blend": 0.278
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": false,
+    "trend": 0.343,
+    "model": 0.6,
+    "blend": 0.472
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 1.0,
+    "blend": 0.968
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": true,
+    "trend": 0.574,
+    "model": 1.0,
+    "blend": 0.787
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.9,
+    "blend": 0.888
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": true,
+    "trend": 0.883,
+    "model": 0.9,
+    "blend": 0.891
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 1.0,
+    "blend": 0.957
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 1.0,
+    "blend": 0.967
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 1.0,
+    "blend": 0.968
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.7,
+    "blend": 0.39
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": true,
+    "trend": 0.673,
+    "model": 0.8,
+    "blend": 0.736
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": true,
+    "trend": 0.737,
+    "model": 1.0,
+    "blend": 0.869
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.4,
+    "blend": 0.243
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 1.0,
+    "blend": 0.974
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 1.0,
+    "blend": 0.967
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 1.0,
+    "blend": 0.949
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 1.0,
+    "blend": 0.932
+   }
+  ],
+  "linear": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 1.0,
+    "blend": 0.893
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.4,
+    "blend": 0.261
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": true,
+    "trend": 0.9,
+    "model": 1.0,
+    "blend": 0.95
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": true,
+    "trend": 0.819,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 1.0,
+    "blend": 0.979
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 1.0,
+    "blend": 0.982
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": false,
+    "trend": 0.141,
+    "model": 0.3,
+    "blend": 0.22
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": true,
+    "trend": 0.854,
+    "model": 0.9,
+    "blend": 0.877
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.1,
+    "blend": 0.11
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.2,
+    "blend": 0.124
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 1.0,
+    "blend": 0.959
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 0.9,
+    "blend": 0.945
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": true,
+    "trend": 0.881,
+    "model": 1.0,
+    "blend": 0.94
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": true,
+    "trend": 0.718,
+    "model": 1.0,
+    "blend": 0.859
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.2,
+    "blend": 0.149
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.8,
+    "blend": 0.807
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": true,
+    "trend": 0.809,
+    "model": 0.8,
+    "blend": 0.804
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": true,
+    "trend": 0.848,
+    "model": 0.95,
+    "blend": 0.899
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": true,
+    "trend": 0.974,
+    "model": 1.0,
+    "blend": 0.987
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.3,
+    "blend": 0.228
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 1.0,
+    "blend": 0.957
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": true,
+    "trend": 0.863,
+    "model": 1.0,
+    "blend": 0.931
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 1.0,
+    "blend": 0.968
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": false,
+    "trend": 0.334,
+    "model": 0.4,
+    "blend": 0.367
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 1.0,
+    "blend": 0.938
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": true,
+    "trend": 0.883,
+    "model": 1.0,
+    "blend": 0.941
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 1.0,
+    "blend": 0.957
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.9,
+    "blend": 0.917
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 1.0,
+    "blend": 0.968
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.5,
+    "blend": 0.29
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.1,
+    "blend": 0.117
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": false,
+    "trend": 0.213,
+    "model": 0.9,
+    "blend": 0.557
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.3,
+    "blend": 0.193
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 1.0,
+    "blend": 0.974
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 1.0,
+    "blend": 0.967
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": false,
+    "trend": 0.573,
+    "model": 0.7,
+    "blend": 0.636
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 1.0,
+    "blend": 0.932
+   }
+  ],
+  "figma": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 0.8,
+    "blend": 0.793
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.4,
+    "blend": 0.261
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": true,
+    "trend": 0.9,
+    "model": 1.0,
+    "blend": 0.95
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.7,
+    "blend": 0.472
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 1.0,
+    "blend": 0.979
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 1.0,
+    "blend": 0.982
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": true,
+    "trend": 0.779,
+    "model": 1.0,
+    "blend": 0.89
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": true,
+    "trend": 0.854,
+    "model": 1.0,
+    "blend": 0.927
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.1,
+    "blend": 0.11
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.3,
+    "blend": 0.174
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": false,
+    "trend": 0.311,
+    "model": 0.6,
+    "blend": 0.456
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 1.0,
+    "blend": 0.995
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": true,
+    "trend": 0.881,
+    "model": 1.0,
+    "blend": 0.94
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.4,
+    "blend": 0.256
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.3,
+    "blend": 0.199
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": false,
+    "trend": 0.418,
+    "model": 0.5,
+    "blend": 0.459
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": true,
+    "trend": 0.809,
+    "model": 1.0,
+    "blend": 0.904
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.1,
+    "blend": 0.093
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": true,
+    "trend": 0.974,
+    "model": 0.95,
+    "blend": 0.962
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.5,
+    "blend": 0.328
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": false,
+    "trend": 0.501,
+    "model": 0.6,
+    "blend": 0.55
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": false,
+    "trend": 0.343,
+    "model": 0.5,
+    "blend": 0.422
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.9,
+    "blend": 0.915
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.9,
+    "blend": 0.918
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": false,
+    "trend": 0.334,
+    "model": 0.6,
+    "blend": 0.467
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": false,
+    "trend": 0.534,
+    "model": 0.7,
+    "blend": 0.617
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": false,
+    "trend": 0.237,
+    "model": 0.6,
+    "blend": 0.419
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.8,
+    "blend": 0.857
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": false,
+    "trend": 0.217,
+    "model": 0.7,
+    "blend": 0.458
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": false,
+    "trend": 0.455,
+    "model": 0.7,
+    "blend": 0.577
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.6,
+    "blend": 0.34
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.3,
+    "blend": 0.217
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": false,
+    "trend": 0.213,
+    "model": 0.9,
+    "blend": 0.557
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.3,
+    "blend": 0.193
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 1.0,
+    "blend": 0.974
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": false,
+    "trend": 0.15,
+    "model": 0.5,
+    "blend": 0.325
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": false,
+    "trend": 0.573,
+    "model": 0.8,
+    "blend": 0.686
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 1.0,
+    "blend": 0.932
+   }
+  ],
+  "shopify": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 0.95,
+    "blend": 0.868
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": true,
+    "trend": 0.875,
+    "model": 0.95,
+    "blend": 0.912
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": true,
+    "trend": 0.9,
+    "model": 1.0,
+    "blend": 0.95
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": true,
+    "trend": 0.819,
+    "model": 0.95,
+    "blend": 0.885
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 1.0,
+    "blend": 0.979
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 1.0,
+    "blend": 0.982
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": true,
+    "trend": 0.779,
+    "model": 1.0,
+    "blend": 0.89
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": false,
+    "trend": 0.131,
+    "model": 0.3,
+    "blend": 0.216
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.1,
+    "blend": 0.11
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.4,
+    "blend": 0.224
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": false,
+    "trend": 0.311,
+    "model": 0.6,
+    "blend": 0.456
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 0.8,
+    "blend": 0.895
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": true,
+    "trend": 0.881,
+    "model": 0.9,
+    "blend": 0.89
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": true,
+    "trend": 0.718,
+    "model": 1.0,
+    "blend": 0.859
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.4,
+    "blend": 0.249
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.95,
+    "blend": 0.882
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": true,
+    "trend": 0.809,
+    "model": 1.0,
+    "blend": 0.904
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.1,
+    "blend": 0.093
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": false,
+    "trend": 0.25,
+    "model": 0.8,
+    "blend": 0.525
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": true,
+    "trend": 0.673,
+    "model": 0.9,
+    "blend": 0.786
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": true,
+    "trend": 0.863,
+    "model": 0.8,
+    "blend": 0.831
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.95,
+    "blend": 0.94
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 1.0,
+    "blend": 0.968
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": false,
+    "trend": 0.334,
+    "model": 0.7,
+    "blend": 0.517
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.9,
+    "blend": 0.888
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": true,
+    "trend": 0.883,
+    "model": 0.9,
+    "blend": 0.891
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.8,
+    "blend": 0.857
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.85,
+    "blend": 0.892
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.85,
+    "blend": 0.893
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": true,
+    "trend": 0.896,
+    "model": 0.8,
+    "blend": 0.848
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.2,
+    "blend": 0.167
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": true,
+    "trend": 0.737,
+    "model": 1.0,
+    "blend": 0.869
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.3,
+    "blend": 0.193
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 0.95,
+    "blend": 0.949
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.8,
+    "blend": 0.867
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 1.0,
+    "blend": 0.949
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 1.0,
+    "blend": 0.932
+   }
+  ],
+  "apple": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": false,
+    "trend": 0.413,
+    "model": 0.9,
+    "blend": 0.657
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": false,
+    "trend": 0.308,
+    "model": 0.7,
+    "blend": 0.504
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.7,
+    "blend": 0.411
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": false,
+    "trend": 0.115,
+    "model": 0.1,
+    "blend": 0.107
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.1,
+    "blend": 0.172
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 0.8,
+    "blend": 0.879
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": false,
+    "trend": 0.103,
+    "model": 0.4,
+    "blend": 0.251
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": false,
+    "trend": 0.231,
+    "model": 0.5,
+    "blend": 0.366
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": false,
+    "trend": 0.141,
+    "model": 0.3,
+    "blend": 0.22
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": false,
+    "trend": 0.131,
+    "model": 0.2,
+    "blend": 0.166
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.1,
+    "blend": 0.11
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.3,
+    "blend": 0.174
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 0.95,
+    "blend": 0.934
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": false,
+    "trend": 0.354,
+    "model": 0.2,
+    "blend": 0.277
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": false,
+    "trend": 0.208,
+    "model": 0.2,
+    "blend": 0.204
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": false,
+    "trend": 0.253,
+    "model": 0.4,
+    "blend": 0.326
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": true,
+    "trend": 0.718,
+    "model": 0.98,
+    "blend": 0.849
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.3,
+    "blend": 0.199
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.9,
+    "blend": 0.857
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": false,
+    "trend": 0.199,
+    "model": 0.2,
+    "blend": 0.2
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.1,
+    "blend": 0.093
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": false,
+    "trend": 0.25,
+    "model": 0.95,
+    "blend": 0.6
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": true,
+    "trend": 0.673,
+    "model": 0.95,
+    "blend": 0.811
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": true,
+    "trend": 0.863,
+    "model": 0.95,
+    "blend": 0.906
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": false,
+    "trend": 0.283,
+    "model": 0.7,
+    "blend": 0.491
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.95,
+    "blend": 0.94
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": false,
+    "trend": 0.334,
+    "model": 0.5,
+    "blend": 0.417
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.95,
+    "blend": 0.913
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": true,
+    "trend": 0.883,
+    "model": 0.95,
+    "blend": 0.916
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": false,
+    "trend": 0.21,
+    "model": 0.8,
+    "blend": 0.505
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": false,
+    "trend": 0.217,
+    "model": 0.7,
+    "blend": 0.458
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.9,
+    "blend": 0.918
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.7,
+    "blend": 0.39
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.3,
+    "blend": 0.217
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": false,
+    "trend": 0.213,
+    "model": 0.9,
+    "blend": 0.557
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.4,
+    "blend": 0.243
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 0.95,
+    "blend": 0.949
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": false,
+    "trend": 0.15,
+    "model": 0.5,
+    "blend": 0.325
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 0.95,
+    "blend": 0.924
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": false,
+    "trend": 0.453,
+    "model": 0.9,
+    "blend": 0.676
+   }
+  ],
+  "tailwindcss": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": false,
+    "trend": 0.413,
+    "model": 0.4,
+    "blend": 0.407
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": false,
+    "trend": 0.308,
+    "model": 0.2,
+    "blend": 0.254
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.3,
+    "blend": 0.211
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": false,
+    "trend": 0.115,
+    "model": 0.5,
+    "blend": 0.307
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.95,
+    "blend": 0.597
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.6,
+    "blend": 0.422
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": false,
+    "trend": 0.103,
+    "model": 0.7,
+    "blend": 0.401
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": false,
+    "trend": 0.231,
+    "model": 0.4,
+    "blend": 0.316
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": false,
+    "trend": 0.141,
+    "model": 0.5,
+    "blend": 0.32
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": false,
+    "trend": 0.131,
+    "model": 0.4,
+    "blend": 0.266
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.8,
+    "blend": 0.46
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.4,
+    "blend": 0.224
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": false,
+    "trend": 0.311,
+    "model": 0.4,
+    "blend": 0.356
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 0.9,
+    "blend": 0.945
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": false,
+    "trend": 0.208,
+    "model": 0.7,
+    "blend": 0.454
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 0.95,
+    "blend": 0.971
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.1,
+    "blend": 0.106
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.4,
+    "blend": 0.249
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.9,
+    "blend": 0.857
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": false,
+    "trend": 0.199,
+    "model": 0.6,
+    "blend": 0.4
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": true,
+    "trend": 0.848,
+    "model": 0.9,
+    "blend": 0.874
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": true,
+    "trend": 0.974,
+    "model": 0.95,
+    "blend": 0.962
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.3,
+    "blend": 0.228
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.8,
+    "blend": 0.857
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": true,
+    "trend": 0.863,
+    "model": 0.8,
+    "blend": 0.831
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.9,
+    "blend": 0.915
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.95,
+    "blend": 0.94
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": false,
+    "trend": 0.334,
+    "model": 0.4,
+    "blend": 0.367
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": false,
+    "trend": 0.534,
+    "model": 0.7,
+    "blend": 0.617
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": false,
+    "trend": 0.237,
+    "model": 0.4,
+    "blend": 0.319
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.9,
+    "blend": 0.917
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.5,
+    "blend": 0.29
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.3,
+    "blend": 0.217
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": false,
+    "trend": 0.213,
+    "model": 0.8,
+    "blend": 0.507
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.2,
+    "blend": 0.143
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 0.9,
+    "blend": 0.924
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.8,
+    "blend": 0.867
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 0.9,
+    "blend": 0.899
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 0.95,
+    "blend": 0.907
+   }
+  ],
+  "nodejs": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 0.85,
+    "blend": 0.835
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": false,
+    "trend": 0.308,
+    "model": 0.4,
+    "blend": 0.354
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.4,
+    "blend": 0.261
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": false,
+    "trend": 0.115,
+    "model": 0.05,
+    "blend": 0.082
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": true,
+    "trend": 0.819,
+    "model": 0.98,
+    "blend": 0.9
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.15,
+    "blend": 0.197
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": false,
+    "trend": 0.103,
+    "model": 0.15,
+    "blend": 0.126
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": false,
+    "trend": 0.231,
+    "model": 0.05,
+    "blend": 0.141
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": false,
+    "trend": 0.141,
+    "model": 0.1,
+    "blend": 0.12
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": false,
+    "trend": 0.131,
+    "model": 0.05,
+    "blend": 0.091
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": true,
+    "trend": 0.725,
+    "model": 0.99,
+    "blend": 0.857
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.05,
+    "blend": 0.049
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 0.95,
+    "blend": 0.934
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": false,
+    "trend": 0.354,
+    "model": 0.3,
+    "blend": 0.327
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": false,
+    "trend": 0.208,
+    "model": 0.6,
+    "blend": 0.404
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 0.98,
+    "blend": 0.986
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.05,
+    "blend": 0.081
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.1,
+    "blend": 0.099
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": false,
+    "trend": 0.418,
+    "model": 0.2,
+    "blend": 0.309
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": false,
+    "trend": 0.199,
+    "model": 0.2,
+    "blend": 0.2
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.1,
+    "blend": 0.093
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": true,
+    "trend": 0.974,
+    "model": 0.98,
+    "blend": 0.977
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.1,
+    "blend": 0.128
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.8,
+    "blend": 0.857
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": true,
+    "trend": 0.863,
+    "model": 0.7,
+    "blend": 0.781
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.9,
+    "blend": 0.915
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.95,
+    "blend": 0.94
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": false,
+    "trend": 0.334,
+    "model": 0.6,
+    "blend": 0.467
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.9,
+    "blend": 0.888
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": false,
+    "trend": 0.237,
+    "model": 0.3,
+    "blend": 0.269
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.8,
+    "blend": 0.857
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.9,
+    "blend": 0.917
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.4,
+    "blend": 0.24
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.1,
+    "blend": 0.117
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": false,
+    "trend": 0.213,
+    "model": 0.8,
+    "blend": 0.507
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.1,
+    "blend": 0.093
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 0.9,
+    "blend": 0.924
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.7,
+    "blend": 0.817
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 0.95,
+    "blend": 0.924
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 0.95,
+    "blend": 0.907
+   }
+  ],
+  "mdn": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": false,
+    "trend": 0.413,
+    "model": 0.7,
+    "blend": 0.557
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 0.4,
+    "blend": 0.593
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.5,
+    "blend": 0.311
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": false,
+    "trend": 0.115,
+    "model": 0.05,
+    "blend": 0.082
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.9,
+    "blend": 0.572
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.1,
+    "blend": 0.172
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": false,
+    "trend": 0.103,
+    "model": 0.1,
+    "blend": 0.101
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": false,
+    "trend": 0.231,
+    "model": 0.8,
+    "blend": 0.516
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": false,
+    "trend": 0.141,
+    "model": 0.9,
+    "blend": 0.52
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": false,
+    "trend": 0.131,
+    "model": 0.05,
+    "blend": 0.091
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.6,
+    "blend": 0.36
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.2,
+    "blend": 0.124
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 0.7,
+    "blend": 0.809
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 0.9,
+    "blend": 0.945
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": true,
+    "trend": 0.881,
+    "model": 0.6,
+    "blend": 0.74
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.1,
+    "blend": 0.106
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.3,
+    "blend": 0.199
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.95,
+    "blend": 0.882
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": false,
+    "trend": 0.199,
+    "model": 0.2,
+    "blend": 0.2
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.1,
+    "blend": 0.093
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": true,
+    "trend": 0.974,
+    "model": 0.95,
+    "blend": 0.962
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.3,
+    "blend": 0.228
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": false,
+    "trend": 0.501,
+    "model": 0.4,
+    "blend": 0.45
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": false,
+    "trend": 0.343,
+    "model": 0.4,
+    "blend": 0.372
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.9,
+    "blend": 0.915
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.95,
+    "blend": 0.94
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": false,
+    "trend": 0.334,
+    "model": 0.7,
+    "blend": 0.517
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": false,
+    "trend": 0.534,
+    "model": 0.6,
+    "blend": 0.567
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": false,
+    "trend": 0.237,
+    "model": 0.4,
+    "blend": 0.319
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": false,
+    "trend": 0.21,
+    "model": 0.7,
+    "blend": 0.455
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": false,
+    "trend": 0.217,
+    "model": 0.8,
+    "blend": 0.508
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": true,
+    "trend": 0.896,
+    "model": 0.6,
+    "blend": 0.748
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.2,
+    "blend": 0.167
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": false,
+    "trend": 0.213,
+    "model": 0.8,
+    "blend": 0.507
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.2,
+    "blend": 0.143
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": false,
+    "trend": 0.401,
+    "model": 0.4,
+    "blend": 0.4
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": false,
+    "trend": 0.15,
+    "model": 0.6,
+    "blend": 0.375
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 0.95,
+    "blend": 0.924
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 0.95,
+    "blend": 0.907
+   }
+  ],
+  "theverge": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 0.8,
+    "blend": 0.793
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": true,
+    "trend": 0.875,
+    "model": 0.9,
+    "blend": 0.887
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": false,
+    "trend": 0.115,
+    "model": 0.05,
+    "blend": 0.082
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.05,
+    "blend": 0.147
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.1,
+    "blend": 0.172
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": false,
+    "trend": 0.103,
+    "model": 0.1,
+    "blend": 0.101
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 0.95,
+    "blend": 0.923
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": false,
+    "trend": 0.141,
+    "model": 0.1,
+    "blend": 0.12
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": false,
+    "trend": 0.131,
+    "model": 0.05,
+    "blend": 0.091
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.1,
+    "blend": 0.11
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.7,
+    "blend": 0.374
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 0.8,
+    "blend": 0.859
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 0.8,
+    "blend": 0.895
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": false,
+    "trend": 0.208,
+    "model": 0.1,
+    "blend": 0.154
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 0.4,
+    "blend": 0.696
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": true,
+    "trend": 0.718,
+    "model": 0.95,
+    "blend": 0.834
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": true,
+    "trend": 0.763,
+    "model": 0.95,
+    "blend": 0.856
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.95,
+    "blend": 0.882
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": false,
+    "trend": 0.199,
+    "model": 0.05,
+    "blend": 0.125
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.1,
+    "blend": 0.093
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": true,
+    "trend": 0.974,
+    "model": 0.95,
+    "blend": 0.962
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.9,
+    "blend": 0.528
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.7,
+    "blend": 0.807
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": false,
+    "trend": 0.343,
+    "model": 0.5,
+    "blend": 0.422
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": false,
+    "trend": 0.283,
+    "model": 0.7,
+    "blend": 0.491
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.95,
+    "blend": 0.94
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.9,
+    "blend": 0.918
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": false,
+    "trend": 0.334,
+    "model": 0.6,
+    "blend": 0.467
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.8,
+    "blend": 0.838
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": false,
+    "trend": 0.237,
+    "model": 0.5,
+    "blend": 0.369
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.8,
+    "blend": 0.857
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": false,
+    "trend": 0.217,
+    "model": 0.7,
+    "blend": 0.458
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.85,
+    "blend": 0.893
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.5,
+    "blend": 0.29
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": true,
+    "trend": 0.673,
+    "model": 0.8,
+    "blend": 0.736
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": true,
+    "trend": 0.737,
+    "model": 0.95,
+    "blend": 0.844
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.2,
+    "blend": 0.143
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 0.9,
+    "blend": 0.924
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": false,
+    "trend": 0.15,
+    "model": 0.4,
+    "blend": 0.275
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": false,
+    "trend": 0.573,
+    "model": 0.8,
+    "blend": 0.686
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 0.9,
+    "blend": 0.882
+   }
+  ],
+  "slack": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 1.0,
+    "blend": 0.893
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.1,
+    "blend": 0.111
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": true,
+    "trend": 0.9,
+    "model": 1.0,
+    "blend": 0.95
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": true,
+    "trend": 0.819,
+    "model": 0.9,
+    "blend": 0.86
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 1.0,
+    "blend": 0.979
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 1.0,
+    "blend": 0.982
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": false,
+    "trend": 0.141,
+    "model": 0.1,
+    "blend": 0.12
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": true,
+    "trend": 0.854,
+    "model": 1.0,
+    "blend": 0.927
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.05,
+    "blend": 0.085
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.2,
+    "blend": 0.124
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 1.0,
+    "blend": 0.959
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 0.9,
+    "blend": 0.945
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": true,
+    "trend": 0.881,
+    "model": 1.0,
+    "blend": 0.94
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.8,
+    "blend": 0.456
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.1,
+    "blend": 0.099
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.95,
+    "blend": 0.882
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": true,
+    "trend": 0.809,
+    "model": 1.0,
+    "blend": 0.904
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.05,
+    "blend": 0.068
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": false,
+    "trend": 0.25,
+    "model": 0.95,
+    "blend": 0.6
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": true,
+    "trend": 0.673,
+    "model": 0.9,
+    "blend": 0.786
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": true,
+    "trend": 0.863,
+    "model": 0.8,
+    "blend": 0.831
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": false,
+    "trend": 0.283,
+    "model": 0.7,
+    "blend": 0.491
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 1.0,
+    "blend": 0.968
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": true,
+    "trend": 0.574,
+    "model": 1.0,
+    "blend": 0.787
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 1.0,
+    "blend": 0.938
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": true,
+    "trend": 0.883,
+    "model": 1.0,
+    "blend": 0.941
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": false,
+    "trend": 0.21,
+    "model": 0.7,
+    "blend": 0.455
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": false,
+    "trend": 0.217,
+    "model": 0.8,
+    "blend": 0.508
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.7,
+    "blend": 0.39
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.1,
+    "blend": 0.117
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": false,
+    "trend": 0.213,
+    "model": 0.9,
+    "blend": 0.557
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.3,
+    "blend": 0.193
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 1.0,
+    "blend": 0.974
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": false,
+    "trend": 0.15,
+    "model": 0.6,
+    "blend": 0.375
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 1.0,
+    "blend": 0.949
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 0.9,
+    "blend": 0.882
+   }
+  ],
+  "dropbox": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 0.95,
+    "blend": 0.868
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": true,
+    "trend": 0.875,
+    "model": 0.9,
+    "blend": 0.887
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": true,
+    "trend": 0.9,
+    "model": 1.0,
+    "blend": 0.95
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.1,
+    "blend": 0.172
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 1.0,
+    "blend": 0.979
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 0.95,
+    "blend": 0.957
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": true,
+    "trend": 0.779,
+    "model": 1.0,
+    "blend": 0.89
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": true,
+    "trend": 0.854,
+    "model": 1.0,
+    "blend": 0.927
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.05,
+    "blend": 0.085
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.2,
+    "blend": 0.124
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 1.0,
+    "blend": 0.959
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 0.8,
+    "blend": 0.895
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": false,
+    "trend": 0.208,
+    "model": 0.3,
+    "blend": 0.254
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 1.0,
+    "blend": 0.556
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.3,
+    "blend": 0.199
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.9,
+    "blend": 0.857
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": true,
+    "trend": 0.809,
+    "model": 0.9,
+    "blend": 0.854
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.05,
+    "blend": 0.068
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": false,
+    "trend": 0.25,
+    "model": 0.9,
+    "blend": 0.575
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.6,
+    "blend": 0.378
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": false,
+    "trend": 0.501,
+    "model": 0.7,
+    "blend": 0.6
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": false,
+    "trend": 0.343,
+    "model": 0.6,
+    "blend": 0.472
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": false,
+    "trend": 0.283,
+    "model": 0.8,
+    "blend": 0.541
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.95,
+    "blend": 0.94
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": false,
+    "trend": 0.334,
+    "model": 0.7,
+    "blend": 0.517
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.95,
+    "blend": 0.913
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": true,
+    "trend": 0.883,
+    "model": 0.85,
+    "blend": 0.866
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": false,
+    "trend": 0.21,
+    "model": 0.7,
+    "blend": 0.455
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": false,
+    "trend": 0.217,
+    "model": 0.8,
+    "blend": 0.508
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.9,
+    "blend": 0.918
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.7,
+    "blend": 0.39
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.2,
+    "blend": 0.167
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": true,
+    "trend": 0.737,
+    "model": 1.0,
+    "blend": 0.869
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.3,
+    "blend": 0.193
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 1.0,
+    "blend": 0.974
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": false,
+    "trend": 0.15,
+    "model": 0.5,
+    "blend": 0.325
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 0.95,
+    "blend": 0.924
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 0.95,
+    "blend": 0.907
+   }
+  ],
+  "openai": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 1.0,
+    "blend": 0.893
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.1,
+    "blend": 0.111
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": false,
+    "trend": 0.115,
+    "model": 0.4,
+    "blend": 0.257
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.7,
+    "blend": 0.472
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 1.0,
+    "blend": 0.979
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 0.9,
+    "blend": 0.932
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": false,
+    "trend": 0.141,
+    "model": 0.5,
+    "blend": 0.32
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": true,
+    "trend": 0.854,
+    "model": 0.8,
+    "blend": 0.827
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.1,
+    "blend": 0.11
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.3,
+    "blend": 0.174
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 1.0,
+    "blend": 0.959
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 0.7,
+    "blend": 0.845
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": true,
+    "trend": 0.881,
+    "model": 0.8,
+    "blend": 0.84
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.6,
+    "blend": 0.356
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.4,
+    "blend": 0.249
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": false,
+    "trend": 0.418,
+    "model": 0.3,
+    "blend": 0.359
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": false,
+    "trend": 0.199,
+    "model": 0.4,
+    "blend": 0.3
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.3,
+    "blend": 0.193
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": true,
+    "trend": 0.974,
+    "model": 1.0,
+    "blend": 0.987
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.5,
+    "blend": 0.328
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": true,
+    "trend": 0.863,
+    "model": 0.9,
+    "blend": 0.881
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": false,
+    "trend": 0.283,
+    "model": 0.7,
+    "blend": 0.491
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 1.0,
+    "blend": 0.968
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": true,
+    "trend": 0.574,
+    "model": 0.8,
+    "blend": 0.687
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.9,
+    "blend": 0.888
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": true,
+    "trend": 0.883,
+    "model": 0.9,
+    "blend": 0.891
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.9,
+    "blend": 0.917
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.9,
+    "blend": 0.918
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.6,
+    "blend": 0.34
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.2,
+    "blend": 0.167
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": false,
+    "trend": 0.213,
+    "model": 0.9,
+    "blend": 0.557
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.3,
+    "blend": 0.193
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 0.9,
+    "blend": 0.924
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": false,
+    "trend": 0.15,
+    "model": 0.5,
+    "blend": 0.325
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": false,
+    "trend": 0.573,
+    "model": 0.7,
+    "blend": 0.636
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 1.0,
+    "blend": 0.932
+   }
+  ],
+  "gitlab": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 1.0,
+    "blend": 0.893
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.3,
+    "blend": 0.211
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": true,
+    "trend": 0.9,
+    "model": 1.0,
+    "blend": 0.95
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.9,
+    "blend": 0.572
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 1.0,
+    "blend": 0.979
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 1.0,
+    "blend": 0.982
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": true,
+    "trend": 0.779,
+    "model": 1.0,
+    "blend": 0.89
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": true,
+    "trend": 0.854,
+    "model": 1.0,
+    "blend": 0.927
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.7,
+    "blend": 0.41
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.4,
+    "blend": 0.224
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 1.0,
+    "blend": 0.959
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 1.0,
+    "blend": 0.995
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": true,
+    "trend": 0.881,
+    "model": 0.9,
+    "blend": 0.89
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.2,
+    "blend": 0.156
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": true,
+    "trend": 0.763,
+    "model": 0.9,
+    "blend": 0.831
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.9,
+    "blend": 0.857
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": false,
+    "trend": 0.199,
+    "model": 0.4,
+    "blend": 0.3
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.1,
+    "blend": 0.093
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": false,
+    "trend": 0.25,
+    "model": 0.9,
+    "blend": 0.575
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.5,
+    "blend": 0.328
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": true,
+    "trend": 0.863,
+    "model": 0.8,
+    "blend": 0.831
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.8,
+    "blend": 0.865
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": false,
+    "trend": 0.501,
+    "model": 0.5,
+    "blend": 0.5
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": true,
+    "trend": 0.574,
+    "model": 0.8,
+    "blend": 0.687
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.9,
+    "blend": 0.888
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": false,
+    "trend": 0.237,
+    "model": 0.5,
+    "blend": 0.369
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": false,
+    "trend": 0.21,
+    "model": 0.6,
+    "blend": 0.405
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": false,
+    "trend": 0.217,
+    "model": 0.7,
+    "blend": 0.458
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.9,
+    "blend": 0.918
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.6,
+    "blend": 0.34
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.4,
+    "blend": 0.267
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": false,
+    "trend": 0.213,
+    "model": 0.9,
+    "blend": 0.557
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": true,
+    "trend": 0.609,
+    "model": 0.5,
+    "blend": 0.554
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 1.0,
+    "blend": 0.974
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": false,
+    "trend": 0.15,
+    "model": 0.6,
+    "blend": 0.375
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 1.0,
+    "blend": 0.949
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 1.0,
+    "blend": 0.932
+   }
+  ],
+  "atlassian": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 0.95,
+    "blend": 0.868
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.6,
+    "blend": 0.361
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": true,
+    "trend": 0.9,
+    "model": 1.0,
+    "blend": 0.95
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": true,
+    "trend": 0.819,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 1.0,
+    "blend": 0.979
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 1.0,
+    "blend": 0.982
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": false,
+    "trend": 0.141,
+    "model": 0.1,
+    "blend": 0.12
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": false,
+    "trend": 0.131,
+    "model": 0.4,
+    "blend": 0.266
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.3,
+    "blend": 0.21
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.3,
+    "blend": 0.174
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 1.0,
+    "blend": 0.959
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 0.95,
+    "blend": 0.97
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": false,
+    "trend": 0.208,
+    "model": 0.5,
+    "blend": 0.354
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.7,
+    "blend": 0.406
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.4,
+    "blend": 0.249
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.95,
+    "blend": 0.882
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": true,
+    "trend": 0.809,
+    "model": 1.0,
+    "blend": 0.904
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": true,
+    "trend": 0.848,
+    "model": 0.8,
+    "blend": 0.824
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": false,
+    "trend": 0.25,
+    "model": 0.9,
+    "blend": 0.575
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": true,
+    "trend": 0.673,
+    "model": 0.9,
+    "blend": 0.786
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": true,
+    "trend": 0.863,
+    "model": 0.8,
+    "blend": 0.831
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.9,
+    "blend": 0.915
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 1.0,
+    "blend": 0.968
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": true,
+    "trend": 0.574,
+    "model": 0.85,
+    "blend": 0.712
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 1.0,
+    "blend": 0.938
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": true,
+    "trend": 0.883,
+    "model": 0.95,
+    "blend": 0.916
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.85,
+    "blend": 0.882
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.85,
+    "blend": 0.892
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": true,
+    "trend": 0.896,
+    "model": 0.8,
+    "blend": 0.848
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.1,
+    "blend": 0.117
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": true,
+    "trend": 0.737,
+    "model": 1.0,
+    "blend": 0.869
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.3,
+    "blend": 0.193
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 1.0,
+    "blend": 0.974
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": false,
+    "trend": 0.15,
+    "model": 0.4,
+    "blend": 0.275
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 1.0,
+    "blend": 0.949
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 1.0,
+    "blend": 0.932
+   }
+  ],
+  "webflow": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 0.95,
+    "blend": 0.868
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.1,
+    "blend": 0.111
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": true,
+    "trend": 0.9,
+    "model": 0.9,
+    "blend": 0.9
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.3,
+    "blend": 0.272
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 1.0,
+    "blend": 0.979
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 1.0,
+    "blend": 0.982
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": true,
+    "trend": 0.779,
+    "model": 1.0,
+    "blend": 0.89
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": true,
+    "trend": 0.854,
+    "model": 0.95,
+    "blend": 0.902
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.05,
+    "blend": 0.085
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.4,
+    "blend": 0.224
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 1.0,
+    "blend": 0.959
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 1.0,
+    "blend": 0.995
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": false,
+    "trend": 0.208,
+    "model": 0.5,
+    "blend": 0.354
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.1,
+    "blend": 0.106
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.3,
+    "blend": 0.199
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.95,
+    "blend": 0.882
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": true,
+    "trend": 0.809,
+    "model": 1.0,
+    "blend": 0.904
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.05,
+    "blend": 0.068
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": true,
+    "trend": 0.974,
+    "model": 1.0,
+    "blend": 0.987
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": true,
+    "trend": 0.673,
+    "model": 0.9,
+    "blend": 0.786
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": true,
+    "trend": 0.863,
+    "model": 0.8,
+    "blend": 0.831
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.95,
+    "blend": 0.94
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": true,
+    "trend": 0.574,
+    "model": 0.95,
+    "blend": 0.762
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.85,
+    "blend": 0.863
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": true,
+    "trend": 0.883,
+    "model": 0.9,
+    "blend": 0.891
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.9,
+    "blend": 0.917
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.7,
+    "blend": 0.39
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": true,
+    "trend": 0.673,
+    "model": 0.9,
+    "blend": 0.786
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": true,
+    "trend": 0.737,
+    "model": 1.0,
+    "blend": 0.869
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.2,
+    "blend": 0.143
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 0.95,
+    "blend": 0.949
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": false,
+    "trend": 0.15,
+    "model": 0.3,
+    "blend": 0.225
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 0.95,
+    "blend": 0.924
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 1.0,
+    "blend": 0.932
+   }
+  ],
+  "python": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 0.85,
+    "blend": 0.835
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": false,
+    "trend": 0.308,
+    "model": 0.3,
+    "blend": 0.304
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.3,
+    "blend": 0.211
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": false,
+    "trend": 0.115,
+    "model": 0.01,
+    "blend": 0.062
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": true,
+    "trend": 0.819,
+    "model": 0.99,
+    "blend": 0.905
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.1,
+    "blend": 0.172
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": false,
+    "trend": 0.103,
+    "model": 0.1,
+    "blend": 0.101
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": false,
+    "trend": 0.231,
+    "model": 0.05,
+    "blend": 0.141
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": false,
+    "trend": 0.141,
+    "model": 0.05,
+    "blend": 0.095
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": false,
+    "trend": 0.131,
+    "model": 0.01,
+    "blend": 0.071
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.7,
+    "blend": 0.41
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.1,
+    "blend": 0.074
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 0.9,
+    "blend": 0.909
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 0.99,
+    "blend": 0.99
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": false,
+    "trend": 0.208,
+    "model": 0.6,
+    "blend": 0.404
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 0.99,
+    "blend": 0.991
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": true,
+    "trend": 0.718,
+    "model": 0.8,
+    "blend": 0.759
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": true,
+    "trend": 0.763,
+    "model": 0.95,
+    "blend": 0.856
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.95,
+    "blend": 0.882
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": false,
+    "trend": 0.199,
+    "model": 0.1,
+    "blend": 0.15
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.05,
+    "blend": 0.068
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": false,
+    "trend": 0.25,
+    "model": 0.7,
+    "blend": 0.475
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.2,
+    "blend": 0.178
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.8,
+    "blend": 0.857
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": false,
+    "trend": 0.343,
+    "model": 0.3,
+    "blend": 0.322
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": false,
+    "trend": 0.283,
+    "model": 0.5,
+    "blend": 0.391
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.95,
+    "blend": 0.94
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": false,
+    "trend": 0.501,
+    "model": 0.4,
+    "blend": 0.45
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": false,
+    "trend": 0.334,
+    "model": 0.5,
+    "blend": 0.417
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.9,
+    "blend": 0.888
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": false,
+    "trend": 0.237,
+    "model": 0.3,
+    "blend": 0.269
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": false,
+    "trend": 0.21,
+    "model": 0.5,
+    "blend": 0.355
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": false,
+    "trend": 0.217,
+    "model": 0.6,
+    "blend": 0.408
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": false,
+    "trend": 0.455,
+    "model": 0.6,
+    "blend": 0.527
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.4,
+    "blend": 0.24
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.2,
+    "blend": 0.167
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": false,
+    "trend": 0.213,
+    "model": 0.8,
+    "blend": 0.507
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.1,
+    "blend": 0.093
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": false,
+    "trend": 0.401,
+    "model": 0.5,
+    "blend": 0.45
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": false,
+    "trend": 0.15,
+    "model": 0.5,
+    "blend": 0.325
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 0.95,
+    "blend": 0.924
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": false,
+    "trend": 0.453,
+    "model": 0.8,
+    "blend": 0.626
+   }
+  ],
+  "vscode": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 1.0,
+    "blend": 0.893
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": true,
+    "trend": 0.875,
+    "model": 0.9,
+    "blend": 0.887
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": false,
+    "trend": 0.115,
+    "model": 0.1,
+    "blend": 0.107
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": true,
+    "trend": 0.819,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 0.9,
+    "blend": 0.929
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": false,
+    "trend": 0.103,
+    "model": 0.2,
+    "blend": 0.151
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": false,
+    "trend": 0.231,
+    "model": 0.1,
+    "blend": 0.166
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": false,
+    "trend": 0.141,
+    "model": 0.1,
+    "blend": 0.12
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": false,
+    "trend": 0.131,
+    "model": 0.1,
+    "blend": 0.116
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": true,
+    "trend": 0.725,
+    "model": 0.9,
+    "blend": 0.812
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.1,
+    "blend": 0.074
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": false,
+    "trend": 0.311,
+    "model": 0.3,
+    "blend": 0.306
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 0.8,
+    "blend": 0.895
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": true,
+    "trend": 0.881,
+    "model": 0.9,
+    "blend": 0.89
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.05,
+    "blend": 0.081
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.1,
+    "blend": 0.099
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.7,
+    "blend": 0.757
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": true,
+    "trend": 0.809,
+    "model": 1.0,
+    "blend": 0.904
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.1,
+    "blend": 0.093
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": true,
+    "trend": 0.974,
+    "model": 1.0,
+    "blend": 0.987
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.3,
+    "blend": 0.228
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": false,
+    "trend": 0.501,
+    "model": 0.4,
+    "blend": 0.45
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": false,
+    "trend": 0.343,
+    "model": 0.4,
+    "blend": 0.372
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": false,
+    "trend": 0.283,
+    "model": 0.5,
+    "blend": 0.391
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": false,
+    "trend": 0.648,
+    "model": 0.8,
+    "blend": 0.724
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": false,
+    "trend": 0.501,
+    "model": 0.7,
+    "blend": 0.6
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": false,
+    "trend": 0.334,
+    "model": 0.6,
+    "blend": 0.467
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": false,
+    "trend": 0.534,
+    "model": 0.5,
+    "blend": 0.517
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": false,
+    "trend": 0.237,
+    "model": 0.4,
+    "blend": 0.319
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": false,
+    "trend": 0.21,
+    "model": 0.5,
+    "blend": 0.355
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": false,
+    "trend": 0.217,
+    "model": 0.6,
+    "blend": 0.408
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": false,
+    "trend": 0.455,
+    "model": 0.7,
+    "blend": 0.577
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.5,
+    "blend": 0.29
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.2,
+    "blend": 0.167
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": false,
+    "trend": 0.213,
+    "model": 0.8,
+    "blend": 0.507
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.3,
+    "blend": 0.193
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 0.8,
+    "blend": 0.874
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": false,
+    "trend": 0.15,
+    "model": 0.5,
+    "blend": 0.325
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": false,
+    "trend": 0.573,
+    "model": 0.7,
+    "blend": 0.636
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": false,
+    "trend": 0.453,
+    "model": 0.8,
+    "blend": 0.626
+   }
+  ],
+  "docker": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 1.0,
+    "blend": 0.893
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.4,
+    "blend": 0.261
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": true,
+    "trend": 0.9,
+    "model": 1.0,
+    "blend": 0.95
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": true,
+    "trend": 0.819,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": true,
+    "trend": 0.958,
+    "model": 1.0,
+    "blend": 0.979
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 1.0,
+    "blend": 0.982
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": true,
+    "trend": 0.779,
+    "model": 1.0,
+    "blend": 0.89
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": true,
+    "trend": 0.854,
+    "model": 0.9,
+    "blend": 0.877
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": true,
+    "trend": 0.725,
+    "model": 1.0,
+    "blend": 0.862
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.1,
+    "blend": 0.074
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 1.0,
+    "blend": 0.959
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 1.0,
+    "blend": 0.995
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": false,
+    "trend": 0.208,
+    "model": 0.3,
+    "blend": 0.254
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 1.0,
+    "blend": 0.996
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.1,
+    "blend": 0.106
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": true,
+    "trend": 0.763,
+    "model": 0.9,
+    "blend": 0.831
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 1.0,
+    "blend": 0.907
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": false,
+    "trend": 0.199,
+    "model": 0.4,
+    "blend": 0.3
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.2,
+    "blend": 0.143
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": false,
+    "trend": 0.25,
+    "model": 0.9,
+    "blend": 0.575
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": false,
+    "trend": 0.156,
+    "model": 0.4,
+    "blend": 0.278
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": false,
+    "trend": 0.343,
+    "model": 0.5,
+    "blend": 0.422
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.9,
+    "blend": 0.915
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 1.0,
+    "blend": 0.965
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 1.0,
+    "blend": 0.968
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": true,
+    "trend": 0.574,
+    "model": 0.9,
+    "blend": 0.737
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.9,
+    "blend": 0.888
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": true,
+    "trend": 0.883,
+    "model": 0.9,
+    "blend": 0.891
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": false,
+    "trend": 0.21,
+    "model": 0.7,
+    "blend": 0.455
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": true,
+    "trend": 0.935,
+    "model": 0.9,
+    "blend": 0.917
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.9,
+    "blend": 0.918
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.6,
+    "blend": 0.34
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": false,
+    "trend": 0.134,
+    "model": 0.2,
+    "blend": 0.167
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": false,
+    "trend": 0.213,
+    "model": 0.9,
+    "blend": 0.557
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.3,
+    "blend": 0.193
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 1.0,
+    "blend": 0.974
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": false,
+    "trend": 0.15,
+    "model": 0.5,
+    "blend": 0.325
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 1.0,
+    "blend": 0.949
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": false,
+    "trend": 0.453,
+    "model": 0.8,
+    "blend": 0.626
+   }
+  ],
+  "squarespace": [
+   {
+    "id": "c_ai",
+    "statement": "The page text mentions AI or artificial intelligence",
+    "true_in_2026": true,
+    "trend": 0.82,
+    "model": 1.0,
+    "blend": 0.91
+   },
+   {
+    "id": "c_agent",
+    "statement": "The page text mentions agents",
+    "true_in_2026": true,
+    "trend": 0.785,
+    "model": 0.8,
+    "blend": 0.793
+   },
+   {
+    "id": "c_assistant",
+    "statement": "The page text mentions a copilot, assistant or chatbot",
+    "true_in_2026": false,
+    "trend": 0.121,
+    "model": 0.4,
+    "blend": 0.261
+   },
+   {
+    "id": "c_pricing_nav",
+    "statement": "The header or navigation links to pricing",
+    "true_in_2026": false,
+    "trend": 0.115,
+    "model": 0.7,
+    "blend": 0.407
+   },
+   {
+    "id": "c_docs_nav",
+    "statement": "The header or navigation links to docs",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.1,
+    "blend": 0.172
+   },
+   {
+    "id": "c_enterprise",
+    "statement": "The page text mentions enterprise",
+    "true_in_2026": false,
+    "trend": 0.243,
+    "model": 0.6,
+    "blend": 0.422
+   },
+   {
+    "id": "c_customers",
+    "statement": "The page text mentions customers or case studies",
+    "true_in_2026": true,
+    "trend": 0.963,
+    "model": 0.95,
+    "blend": 0.957
+   },
+   {
+    "id": "c_login",
+    "statement": "The page offers log in or sign in",
+    "true_in_2026": true,
+    "trend": 0.895,
+    "model": 1.0,
+    "blend": 0.948
+   },
+   {
+    "id": "c_free",
+    "statement": "The page offers something free (free trial, start for free)",
+    "true_in_2026": true,
+    "trend": 0.779,
+    "model": 1.0,
+    "blend": 0.89
+   },
+   {
+    "id": "c_demo",
+    "statement": "The page asks visitors to book a demo or contact sales",
+    "true_in_2026": false,
+    "trend": 0.131,
+    "model": 0.2,
+    "blend": 0.166
+   },
+   {
+    "id": "c_open_source",
+    "statement": "The page text mentions open source",
+    "true_in_2026": false,
+    "trend": 0.12,
+    "model": 0.05,
+    "blend": 0.085
+   },
+   {
+    "id": "c_email_capture",
+    "statement": "The page has an email input field",
+    "true_in_2026": false,
+    "trend": 0.048,
+    "model": 0.3,
+    "blend": 0.174
+   },
+   {
+    "id": "c_security",
+    "statement": "The page text mentions security or compliance",
+    "true_in_2026": true,
+    "trend": 0.918,
+    "model": 0.9,
+    "blend": 0.909
+   },
+   {
+    "id": "c_community",
+    "statement": "The page text mentions community or Discord",
+    "true_in_2026": true,
+    "trend": 0.989,
+    "model": 0.8,
+    "blend": 0.895
+   },
+   {
+    "id": "c_changelog",
+    "statement": "The page links to a changelog or what's new",
+    "true_in_2026": false,
+    "trend": 0.208,
+    "model": 0.2,
+    "blend": 0.204
+   },
+   {
+    "id": "c_developers",
+    "statement": "The page text addresses developers, APIs or SDKs",
+    "true_in_2026": true,
+    "trend": 0.991,
+    "model": 0.9,
+    "blend": 0.946
+   },
+   {
+    "id": "c_mobile_app",
+    "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+    "true_in_2026": false,
+    "trend": 0.111,
+    "model": 0.5,
+    "blend": 0.306
+   },
+   {
+    "id": "c_newsletter",
+    "statement": "The page mentions a newsletter or subscribing",
+    "true_in_2026": false,
+    "trend": 0.098,
+    "model": 0.4,
+    "blend": 0.249
+   },
+   {
+    "id": "c_long",
+    "statement": "The page has more than 800 words of visible text",
+    "true_in_2026": true,
+    "trend": 0.814,
+    "model": 0.95,
+    "blend": 0.882
+   },
+   {
+    "id": "c_templates",
+    "statement": "The page text mentions templates or a marketplace",
+    "true_in_2026": true,
+    "trend": 0.809,
+    "model": 1.0,
+    "blend": 0.904
+   },
+   {
+    "id": "d_dark_default",
+    "statement": "The page is dark by default",
+    "true_in_2026": false,
+    "trend": 0.086,
+    "model": 0.05,
+    "blend": 0.068
+   },
+   {
+    "id": "d_dark_support",
+    "statement": "The styles respond to the visitor's dark-mode setting",
+    "true_in_2026": true,
+    "trend": 0.974,
+    "model": 0.95,
+    "blend": 0.962
+   },
+   {
+    "id": "d_video",
+    "statement": "The page embeds video",
+    "true_in_2026": true,
+    "trend": 0.673,
+    "model": 0.9,
+    "blend": 0.786
+   },
+   {
+    "id": "d_gradients",
+    "statement": "The styles use gradients in five or more places",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.9,
+    "blend": 0.907
+   },
+   {
+    "id": "d_glass",
+    "statement": "The styles use background blur (frosted glass)",
+    "true_in_2026": true,
+    "trend": 0.863,
+    "model": 0.85,
+    "blend": 0.856
+   },
+   {
+    "id": "d_variable_font",
+    "statement": "The styles use variable fonts",
+    "true_in_2026": false,
+    "trend": 0.283,
+    "model": 0.7,
+    "blend": 0.491
+   },
+   {
+    "id": "d_grid",
+    "statement": "The styles use CSS grid layout",
+    "true_in_2026": true,
+    "trend": 0.931,
+    "model": 0.95,
+    "blend": 0.94
+   },
+   {
+    "id": "d_tokens",
+    "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.95,
+    "blend": 0.943
+   },
+   {
+    "id": "d_fluid_type",
+    "statement": "The styles use fluid sizing with clamp()",
+    "true_in_2026": true,
+    "trend": 0.574,
+    "model": 0.95,
+    "blend": 0.762
+   },
+   {
+    "id": "d_round",
+    "statement": "The styles use large corner radii (12px or more)",
+    "true_in_2026": true,
+    "trend": 0.877,
+    "model": 0.9,
+    "blend": 0.888
+   },
+   {
+    "id": "d_motion",
+    "statement": "The styles define eight or more animations",
+    "true_in_2026": true,
+    "trend": 0.883,
+    "model": 0.9,
+    "blend": 0.891
+   },
+   {
+    "id": "d_modern_color",
+    "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+    "true_in_2026": true,
+    "trend": 0.913,
+    "model": 0.8,
+    "blend": 0.857
+   },
+   {
+    "id": "d_container_queries",
+    "statement": "The styles use container queries",
+    "true_in_2026": false,
+    "trend": 0.217,
+    "model": 0.7,
+    "blend": 0.458
+   },
+   {
+    "id": "d_has_selector",
+    "statement": "The styles use the :has() selector",
+    "true_in_2026": true,
+    "trend": 0.937,
+    "model": 0.8,
+    "blend": 0.868
+   },
+   {
+    "id": "d_scroll_motion",
+    "statement": "The styles use scroll-driven animation or view transitions",
+    "true_in_2026": false,
+    "trend": 0.08,
+    "model": 0.5,
+    "blend": 0.29
+   },
+   {
+    "id": "d_serif",
+    "statement": "The styles use a serif typeface somewhere",
+    "true_in_2026": true,
+    "trend": 0.673,
+    "model": 0.9,
+    "blend": 0.786
+   },
+   {
+    "id": "d_modern_images",
+    "statement": "The page serves AVIF or WebP images",
+    "true_in_2026": true,
+    "trend": 0.737,
+    "model": 0.95,
+    "blend": 0.844
+   },
+   {
+    "id": "d_canvas",
+    "statement": "The page has a canvas element (custom graphics)",
+    "true_in_2026": false,
+    "trend": 0.085,
+    "model": 0.2,
+    "blend": 0.143
+   },
+   {
+    "id": "d_svg_heavy",
+    "statement": "The page has ten or more inline SVG graphics",
+    "true_in_2026": true,
+    "trend": 0.947,
+    "model": 0.95,
+    "blend": 0.949
+   },
+   {
+    "id": "d_layers",
+    "statement": "The styles use cascade layers",
+    "true_in_2026": false,
+    "trend": 0.15,
+    "model": 0.4,
+    "blend": 0.275
+   },
+   {
+    "id": "d_sticky",
+    "statement": "The styles use sticky positioning",
+    "true_in_2026": true,
+    "trend": 0.898,
+    "model": 0.95,
+    "blend": 0.924
+   },
+   {
+    "id": "d_aspect_ratio",
+    "statement": "The styles use aspect-ratio",
+    "true_in_2026": true,
+    "trend": 0.865,
+    "model": 0.95,
+    "blend": 0.907
+   }
+  ]
+ }
+}

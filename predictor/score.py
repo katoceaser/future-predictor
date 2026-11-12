@@ -97,20 +97,44 @@ def backtest(models):
     print('\n'.join(lines))
 
 
+FORECAST_MODEL = 'gemma4:26b'  # the best-scoring blend on the backtest of 12 Nov 2026
+
+
 def forecast():
-    """Predict November 2028 with the trend method, trained on every transition we have. Logged so it can be marked later."""
-    facts, _ = observed()
+    """Predict November 2028 with every method, trained on every transition we have.
+    The file is fingerprinted and appended to forecasts/LEDGER.md so it can be marked in 2028 without dispute."""
+    facts, excerpts = observed()
     rates = methods.fit_trend(pairs(facts, 2020) + pairs(facts, 2022) + pairs(facts, 2024))
+    by_id = {page['id']: page for page in collect.pages()}
     pages = {}
     for pid, years in facts.items():
         if 2026 not in years:
             continue
         now = years[2026]
-        probs = methods.trend(rates, now)
-        pages[pid] = [{'id': f, 'statement': LABEL[f], 'true_in_2026': bool(now[f]), 'probability_true_in_2028': round(probs[f], 3)}
-                      for f in now]
-    body = json.dumps({'made': date.today().isoformat(), 'target': '2028-11', 'method': 'trend', 'pages': pages}, indent=1)
+        trend = methods.trend(rates, now)
+        try:
+            model = methods.ask_model(FORECAST_MODEL, by_id[pid], 2026, years.get(2024), now, excerpts[pid, 2026])
+        except Exception as error:
+            print(f'{pid}: model failed, trend only: {error}', flush=True)
+            model = None
+        pages[pid] = [{'id': f, 'statement': LABEL[f], 'true_in_2026': bool(now[f]),
+                       'trend': round(trend[f], 3),
+                       'model': None if model is None else round(model[f], 3),
+                       'blend': round(trend[f] if model is None else (trend[f] + model[f]) / 2, 3)} for f in now]
+        print(pid, flush=True)
+    today = date.today().isoformat()
+    body = json.dumps({'made': today, 'target': '2028-11', 'model': FORECAST_MODEL,
+                       'methods': {'trend': 'trend from 2020-2026', 'model': FORECAST_MODEL, 'blend': 'mean of trend and model'},
+                       'pages': pages}, indent=1)
+    digest = hashlib.sha256(body.encode()).hexdigest()
     FORECASTS.mkdir(exist_ok=True)
-    path = FORECASTS / f'{date.today().isoformat()}-trend.json'
+    path = FORECASTS / f'{today}.json'
     path.write_text(body)
-    print(path, 'sha256', hashlib.sha256(body.encode()).hexdigest())
+    ledger = FORECASTS / 'LEDGER.md'
+    if not ledger.exists():
+        ledger.write_text('# Forecast ledger\n\nOne line per forecast file. Commit each line the day it is made; '
+                          'the fingerprint (SHA-256 of the file) proves the file was not changed afterwards.\n\n'
+                          '| Made | File | Pages | Fingerprint |\n| --- | --- | --- | --- |\n')
+    with ledger.open('a') as f:
+        f.write(f'| {today} | {path.name} | {len(pages)} | `{digest}` |\n')
+    print(path, 'sha256', digest)
