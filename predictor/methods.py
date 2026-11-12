@@ -4,6 +4,7 @@ import os
 import urllib.request
 from pathlib import Path
 
+from . import support
 from .features import FEATURES, GROUP, LABEL
 
 OLLAMA = os.getenv('FUTURE_PREDICTOR_OLLAMA', 'http://100.83.181.11:11434')
@@ -48,32 +49,38 @@ def adoption(facts_by_page, year, exclude):
     return share(year), share(year - 2)
 
 
-def fit_peer(transitions_with_share, bins=(0.0, 0.1, 0.25, 0.5, 0.75, 1.01), strength=4.0):
-    """Like fit_trend, but rates also depend on how widely the fact was already adopted by other pages.
-    Features spread: a fact most peers have is more likely to be switched on."""
-    def bin_of(p):
-        return next(i for i in range(len(bins) - 1) if p < bins[i + 1])
+SHARE_BINS = (0.0, 0.1, 0.25, 0.5, 0.75, 1.01)
+
+
+def share_bin(p):
+    return next(i for i in range(len(SHARE_BINS) - 1) if p < SHARE_BINS[i + 1])
+
+
+def fit_context(transitions, strength=4.0):
+    """Like fit_trend, but rates also depend on a context known at the forecast date, such as how widely
+    other pages had adopted the fact or whether it worked in all browsers yet.
+    `transitions` holds (before, after, context) with context[fid] a hashable label.
+    Sparse cells borrow from the same context across the fact's group, then across all facts."""
     counts = {}
-    for before, after, share in transitions_with_share:
+    for before, after, context in transitions:
         for fid in before:
-            for key in ((fid, before[fid], bin_of(share[fid])), (GROUP[fid], before[fid], bin_of(share[fid])), ('all', before[fid], bin_of(share[fid]))):
-                seen = counts.setdefault(key, [0, 0])
+            for scope in (fid, GROUP[fid], 'all'):
+                seen = counts.setdefault((scope, before[fid], context[fid]), [0, 0])
                 seen[0] += after[fid]
                 seen[1] += 1
 
-    def rate(fid, state, share):
-        b = bin_of(share)
-        on, total = counts.get(('all', state, b), (0, 0))
+    def rate(fid, state, label):
+        on, total = counts.get(('all', state, label), (0, 0))
         prior = (on + (1.0 if state else 0.0)) / (total + 1.0)
-        on, total = counts.get((GROUP[fid], state, b), (0, 0))
-        prior = (on + strength * prior) / (total + strength)
-        on, total = counts.get((fid, state, b), (0, 0))
-        return (on + strength * prior) / (total + strength)
+        for scope in (GROUP[fid], fid):
+            on, total = counts.get((scope, state, label), (0, 0))
+            prior = (on + strength * prior) / (total + strength)
+        return prior
     return rate
 
 
-def peer(rate, now, share):
-    return {fid: rate(fid, value, share[fid]) for fid, value in now.items()}
+def contextual(rate, now, context):
+    return {fid: rate(fid, value, context[fid]) for fid, value in now.items()}
 
 
 def ask_model(model, page, year, earlier, now, excerpt, evidence=None):
@@ -88,15 +95,19 @@ def ask_model(model, page, year, earlier, now, excerpt, evidence=None):
               f'true_in_{year}': bool(now[fid])} for fid in now]
     if evidence:
         share, before = evidence
+        browsers = support.statuses(year)
         for row in facts:
             row[f'share_of_other_sites_true_in_{year}'] = round(share[row['id']], 2)
             if before:
                 row[f'share_of_other_sites_true_in_{year - 2}'] = round(before[row['id']], 2)
+            if browsers[row['id']] != 'n/a':
+                row[f'browser_support_in_{year}'] = browsers[row['id']]
     system = (f'You forecast how web pages change. It is November {year}. For the page described, estimate for each '
               f'statement the probability (0 to 1) that it will be true of the same page in November {year + 2}. '
               'Most facts persist, so move away from the current state only when you have a reason. '
               + ('Where given, the share of other sites with the same fact, now and two years ago, shows what is spreading '
-                 'or fading across the web. ' if evidence else '') +
+                 'or fading across the web, and browser support shows whether a technique works for every visitor yet. '
+                 if evidence else '') +
               'Return JSON mapping every statement id to a probability.')
     user = json.dumps({'page': page['url'], f'title_in_{year}': excerpt['title'],
                        f'opening_text_in_{year}': excerpt['text'], 'statements': facts})

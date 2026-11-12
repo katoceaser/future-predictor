@@ -4,7 +4,7 @@ import json
 from datetime import date
 from pathlib import Path
 
-from . import collect, methods
+from . import collect, methods, support
 from .features import FEATURES, GROUP, LABEL, english, excerpt, extract
 
 RESULTS = Path(__file__).resolve().parent.parent / 'results'
@@ -27,9 +27,18 @@ def pairs(facts, start):
     return [(years[start], years[start + 2]) for years in facts.values() if start in years and start + 2 in years]
 
 
-def peer_pairs(facts, start):
-    """(before, after, adoption share among other pages at `start`) for each page seen at both ends."""
-    return [(years[start], years[start + 2], methods.adoption(facts, start, exclude=pid)[0])
+def peer_context(facts, year, exclude):
+    share = methods.adoption(facts, year, exclude)[0]
+    return {fid: methods.share_bin(share[fid]) for fid in share}
+
+
+def support_context(year):
+    return support.statuses(year)
+
+
+def context_pairs(facts, start, context):
+    """(before, after, context at `start`) for each page seen at both ends."""
+    return [(years[start], years[start + 2], context(facts, start, pid))
             for pid, years in facts.items() if start in years and start + 2 in years]
 
 
@@ -58,14 +67,21 @@ def backtest(models):
     truth = {page['id']: facts[page['id']][2026] for page in test}
     before = {page['id']: facts[page['id']][2024] for page in test}
 
-    peer_rate = methods.fit_peer(peer_pairs(facts, 2020) + peer_pairs(facts, 2022))
+    contexts = {
+        'Trend + peer adoption': peer_context,
+        'Trend + browser support': lambda f, year, pid: support_context(year),
+        'Trend + peer adoption + browser support': lambda f, year, pid: {
+            fid: (bin_, status) for (fid, bin_), status in zip(peer_context(f, year, pid).items(), support_context(year).values())},
+    }
     shares = {p: methods.adoption(facts, 2024, exclude=p) for p in before}
 
     entries = {
         'No change (baseline)': {p: methods.persistence(now) for p, now in before.items()},
         'Trend from 2020-2024': {p: methods.trend(rates, now) for p, now in before.items()},
-        'Trend + peer adoption': {p: methods.peer(peer_rate, now, shares[p][0]) for p, now in before.items()},
     }
+    for name, context in contexts.items():
+        rate = methods.fit_context(context_pairs(facts, 2020, context) + context_pairs(facts, 2022, context))
+        entries[name] = {p: methods.contextual(rate, now, context(facts, 2024, p)) for p, now in before.items()}
     for spec in models:
         model, _, extra = spec.partition('+')
         with_evidence = extra == 'evidence'
@@ -80,7 +96,7 @@ def backtest(models):
                 print(f'   failed: {error}', flush=True)
         if len(answers) == len(test):
             name = model + (' with peer evidence' if with_evidence else '')
-            base = 'Trend + peer adoption' if with_evidence else 'Trend from 2020-2024'
+            base = 'Trend + peer adoption + browser support' if with_evidence else 'Trend from 2020-2024'
             entries[f'Model {name}'] = answers
             entries[f'{base} + {name}'] = {p: {f: (answers[p][f] + entries[base][p][f]) / 2
                                                for f in answers[p]} for p in answers}
