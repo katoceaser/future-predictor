@@ -22,7 +22,7 @@ A method answers with a probability for each fact. The error is the Brier score:
 | --- | --- |
 | No change (baseline) | Assumes 2026 looks like 2024. Anything that cannot beat this is not predicting. |
 | Trend | Learns from 2020 to 2022 and 2022 to 2024 how often each fact switches on or off, then applies that to 2024. Uses no language model, so it cannot have seen the answers. |
-| Model | A local model on the Minisforum reads the 2024 page and its 2022 state and gives a probability for each fact. |
+| Model | A language model (Gemma 4 26B, run locally or through OpenRouter) reads the 2024 page and its 2022 state and gives a probability for each fact. |
 | Trend + model | The average of the two. |
 
 MiroFish (swarm simulation) is parked. Two bounded trials on Playwright ran on 12 Nov 2026 (`trials/mirofish-1`, `trials/mirofish-2`). Once working, its agents only repeated a conclusion the model wrote into the opening posts, and it missed the real change (Playwright's MCP server). It would need a much larger seed with real disagreement to earn a place. The container `mirofish-trial` is stopped, not deleted; `engines/mirofish/.env` holds the Zep key.
