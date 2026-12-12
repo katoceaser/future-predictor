@@ -29,7 +29,7 @@ MiroFish (swarm simulation) is parked. Two bounded trials on Playwright ran on 1
 
 ## Run it
 
-Python 3.11 or newer, no packages to install. Model methods need the Minisforum's Ollama, reached on its Tailscale address `http://100.83.181.11:11434` (override with `FUTURE_PREDICTOR_OLLAMA`).
+Python 3.11 or newer, no packages to install. The model is set in the environment (next section); with none set, every command still runs on the trend alone.
 
 ```bash
 python -m predictor collect
@@ -45,7 +45,30 @@ python -m predictor forecast
 
 - `collect` downloads the archived pages listed in `pages.json` into `data/snapshots/`. It skips what it already has, so run it again if it stops.
 - `backtest` writes `results/scoreboard.md` and `results/backtest.json`. Model answers are cached in `results/model-cache/`.
-- `forecast` writes dated predictions for November 2028 into `forecasts/` and prints a fingerprint of the file, so they can be marked in 2028 without any doubt about what was predicted.
+- `forecast` writes dated predictions for November 2028 into `forecasts/` and prints a fingerprint of the file, so they can be marked in 2028 without any doubt about what was predicted. `forecasts/latest.json` always holds the newest one.
+- The facts read from the archived pages are saved in `results/observed.json`. A copy of the repo without `data/` backtests and forecasts from that file, so nothing has to be downloaded again.
+
+## Run it yourself
+
+Users of the extension run nothing: they read the owner's published `forecasts/latest.json`. Only the owner runs the forecast, once a month, and the model cost does not grow with the number of users.
+
+**1. Pick a model.** Three options:
+
+| Option | Settings | Cost |
+| --- | --- | --- |
+| Cloud model (recommended) | `PREDICTOR_MODEL` = the provider's model name, `PREDICTOR_MODEL_URL` = its OpenAI-compatible address (default `https://openrouter.ai/api/v1`), `PREDICTOR_API_KEY` = your key | About 1 million tokens a month for 200 pages |
+| Your own machine | `PREDICTOR_PROVIDER=ollama`, `PREDICTOR_MODEL_URL=http://<host>:11434`, `PREDICTOR_MODEL` = an Ollama model | Hardware only |
+| No model | Leave `PREDICTOR_MODEL` unset | Free; trend only |
+
+**2. The model has to earn its place.** The first time `forecast` sees a model, it backtests it on the archived pages (one call per page). It blends the model in only if the blend beat the trend alone; otherwise it forecasts on the trend and says so. With `gemma4:26b` the blend removed 27% of the no-change error against 20% for the trend alone (`results/scoreboard.md`). A different model has to show its own number.
+
+**3. Run it every month on GitHub, with no server.**
+1. Fork this repo.
+2. In the fork: Settings → Secrets and variables → Actions. Add the secret `PREDICTOR_API_KEY`, and the variables `PREDICTOR_MODEL` (and `PREDICTOR_MODEL_URL` if your provider is not OpenRouter).
+3. Actions tab → "Monthly forecast" → Run workflow, once, to check it. After that it runs on the 1st of each month and commits the forecast.
+4. Point the extension at `https://raw.githubusercontent.com/<you>/<repo>/main/forecasts/latest.json`.
+
+**Running it on your own PC instead.** `forecast-monthly.ps1` does the same with a Windows scheduled task; edit the three `PREDICTOR_` lines at its top. Use one or the other, not both, or each month gets two forecasts.
 
 ## Read the score with these limits in mind
 

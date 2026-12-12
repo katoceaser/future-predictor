@@ -11,8 +11,18 @@ RESULTS = Path(__file__).resolve().parent.parent / 'results'
 FORECASTS = Path(__file__).resolve().parent.parent / 'forecasts'
 
 
+OBSERVED = RESULTS / 'observed.json'
+
+
 def observed():
-    """{page id: {year: facts}} for every snapshot on disk, plus the 2024 and 2026 excerpts."""
+    """{page id: {year: facts}} for every snapshot on disk, plus the excerpts.
+    The result is saved to results/observed.json, so a fresh copy of the repo (or a GitHub Actions run)
+    can backtest and forecast without downloading 100 MB of archived pages again."""
+    if not collect.SNAPSHOTS.exists():
+        saved = json.loads(OBSERVED.read_text(encoding='utf-8'))
+        facts = {pid: {int(y): f for y, f in years.items()} for pid, years in saved['facts'].items()}
+        excerpts = {(pid, int(y)): e for pid, years in saved['excerpts'].items() for y, e in years.items()}
+        return facts, excerpts
     facts, excerpts = {}, {}
     for page in collect.pages():
         for year in collect.YEARS:
@@ -20,6 +30,11 @@ def observed():
             if snapshot and english(snapshot):
                 facts.setdefault(page['id'], {})[year] = extract(snapshot)
                 excerpts[page['id'], year] = excerpt(snapshot)
+    nested = {}
+    for (pid, year), text in excerpts.items():
+        nested.setdefault(pid, {})[year] = text
+    RESULTS.mkdir(exist_ok=True)
+    OBSERVED.write_text(json.dumps({'facts': facts, 'excerpts': nested}), encoding='utf-8')
     return facts, excerpts
 
 
@@ -128,39 +143,70 @@ def backtest(models):
     print('\n'.join(lines))
 
 
-FORECAST_MODEL = 'gemma4:26b'  # the best-scoring blend on the backtest of 12 Nov 2026
+TREND = 'Trend from 2020-2024'
+
+
+def model_earns_its_place(model):
+    """Use the model only if blending it with the trend beat the trend alone on the backtest.
+    A model that has never been backtested is backtested first (alongside those already on the board)."""
+    path = RESULTS / 'backtest.json'
+    board = json.loads(path.read_text())['board'] if path.exists() else {}
+    if f'{TREND} + {model}' not in board:
+        print(f'{model} is not on the scoreboard yet: backtesting it first', flush=True)
+        known = [name[len('Model '):].replace(' with peer evidence', '+evidence')
+                 for name in board if name.startswith('Model ')]
+        backtest(known + [model])
+        board = json.loads(path.read_text())['board']
+    blend = board.get(f'{TREND} + {model}')
+    if blend is None:
+        print(f'{model}: backtest incomplete, forecasting with the trend only', flush=True)
+        return False
+    if blend['all']['brier'] >= board[TREND]['all']['brier']:
+        print(f'{model}: did not beat the trend on the backtest, forecasting with the trend only', flush=True)
+        return False
+    return True
 
 
 def forecast():
     """Predict November 2028 with every method, trained on every transition we have.
-    The file is fingerprinted and appended to forecasts/LEDGER.md so it can be marked in 2028 without dispute."""
+    The file is fingerprinted and appended to forecasts/LEDGER.md so it can be marked in 2028 without dispute.
+    forecasts/latest.json always holds the newest one, at a fixed address the extension can read."""
+    model_name = methods.MODEL if methods.MODEL and model_earns_its_place(methods.MODEL) else None
     facts, excerpts = observed()
     rates = methods.fit_trend(pairs(facts, 2020) + pairs(facts, 2022) + pairs(facts, 2024))
     by_id = {page['id']: page for page in collect.pages()}
     pages = {}
+    failures_in_a_row = 0
     for pid, years in facts.items():
         if 2026 not in years:
             continue
         now = years[2026]
         trend = methods.trend(rates, now)
-        try:
-            model = methods.ask_model(FORECAST_MODEL, by_id[pid], 2026, years.get(2024), now, excerpts[pid, 2026])
-        except Exception as error:
-            print(f'{pid}: model failed, trend only: {error}', flush=True)
-            model = None
+        model = None
+        if model_name and failures_in_a_row < 3:  # a down server should not cost 20 seconds per page
+            try:
+                model = methods.ask_model(model_name, by_id[pid], 2026, years.get(2024), now, excerpts[pid, 2026])
+                failures_in_a_row = 0
+            except Exception as error:
+                failures_in_a_row += 1
+                print(f'{pid}: model failed, trend only: {error}', flush=True)
+                if failures_in_a_row == 3:
+                    print('3 model failures in a row: the rest of the pages use the trend only', flush=True)
         pages[pid] = [{'id': f, 'statement': LABEL[f], 'true_in_2026': bool(now[f]),
                        'trend': round(trend[f], 3),
                        'model': None if model is None else round(model[f], 3),
                        'blend': round(trend[f] if model is None else (trend[f] + model[f]) / 2, 3)} for f in now]
         print(pid, flush=True)
     today = date.today().isoformat()
-    body = json.dumps({'made': today, 'target': '2028-11', 'model': FORECAST_MODEL,
-                       'methods': {'trend': 'trend from 2020-2026', 'model': FORECAST_MODEL, 'blend': 'mean of trend and model'},
+    body = json.dumps({'made': today, 'target': '2028-11', 'model': model_name,
+                       'methods': {'trend': 'trend from 2020-2026', 'model': model_name,
+                                   'blend': 'mean of trend and model, or the trend alone where there is no model answer'},
                        'pages': pages}, indent=1)
     digest = hashlib.sha256(body.encode()).hexdigest()
     FORECASTS.mkdir(exist_ok=True)
     path = FORECASTS / f'{today}.json'
     path.write_text(body)
+    (FORECASTS / 'latest.json').write_text(body)
     ledger = FORECASTS / 'LEDGER.md'
     if not ledger.exists():
         ledger.write_text('# Forecast ledger\n\nOne line per forecast file. Commit each line the day it is made; '

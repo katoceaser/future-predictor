@@ -8,7 +8,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 
 parser = argparse.ArgumentParser(prog='predictor')
 parser.add_argument('command', choices=['collect', 'backtest', 'forecast'])
-parser.add_argument('--models', default='', help='comma-separated Ollama model names to include as contestants')
+parser.add_argument('--models', default='', help='comma-separated model names to include as contestants (append +evidence for the peer-evidence variant)')
 args = parser.parse_args()
 
 if args.command == 'collect':

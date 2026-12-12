@@ -1,0 +1,40 @@
+# Monthly 2028 forecast. Runs on the 1st of each month, or by hand from the Actions tab.
+# Settings (repo Settings → Secrets and variables → Actions):
+#   variable PREDICTOR_MODEL      e.g. google/gemma-4-26b-it   (leave unset for trend only, no model, no cost)
+#   variable PREDICTOR_MODEL_URL  e.g. https://openrouter.ai/api/v1   (default)
+#   variable PREDICTOR_PROVIDER   openai (default) or ollama
+#   secret   PREDICTOR_API_KEY    the provider's key
+name: Monthly forecast
+
+on:
+  schedule:
+    - cron: '0 9 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Forecast (backtests a new model first)
+        env:
+          PYTHONIOENCODING: utf-8
+          PREDICTOR_MODEL: ${{ vars.PREDICTOR_MODEL }}
+          PREDICTOR_MODEL_URL: ${{ vars.PREDICTOR_MODEL_URL || 'https://openrouter.ai/api/v1' }}
+          PREDICTOR_PROVIDER: ${{ vars.PREDICTOR_PROVIDER || 'openai' }}
+          PREDICTOR_API_KEY: ${{ secrets.PREDICTOR_API_KEY }}
+        run: python -m predictor forecast
+      - name: Commit the forecast
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add forecasts results
+          git commit -m "Monthly 2028 forecast $(date +%F)" || echo "nothing new"
+          git push

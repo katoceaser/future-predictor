@@ -7,7 +7,16 @@ from pathlib import Path
 from . import support
 from .features import FEATURES, GROUP, LABEL
 
-OLLAMA = os.getenv('FUTURE_PREDICTOR_OLLAMA', 'http://100.83.181.11:11434')
+# The model is the owner's choice, set in the environment (see README, "Run it yourself"):
+#   PREDICTOR_MODEL      model name, e.g. google/gemma-4-26b-it or gemma4:26b. Unset means trend only, no model.
+#   PREDICTOR_MODEL_URL  base URL of any OpenAI-compatible API, e.g. https://openrouter.ai/api/v1
+#                        or http://localhost:11434 for Ollama (native API, used when PREDICTOR_PROVIDER=ollama)
+#   PREDICTOR_API_KEY    the provider's key; not needed for a local Ollama
+#   PREDICTOR_PROVIDER   openai (default) or ollama
+MODEL = os.getenv('PREDICTOR_MODEL', '')
+MODEL_URL = os.getenv('PREDICTOR_MODEL_URL', 'https://openrouter.ai/api/v1').rstrip('/')
+API_KEY = os.getenv('PREDICTOR_API_KEY', '')
+PROVIDER = os.getenv('PREDICTOR_PROVIDER', 'openai')
 CACHE = Path(__file__).resolve().parent.parent / 'results' / 'model-cache'
 
 
@@ -111,18 +120,35 @@ def ask_model(model, page, year, earlier, now, excerpt, evidence=None):
               'Return JSON mapping every statement id to a probability.')
     user = json.dumps({'page': page['url'], f'title_in_{year}': excerpt['title'],
                        f'opening_text_in_{year}': excerpt['text'], 'statements': facts})
-    schema = {'type': 'object', 'required': list(now),
-              'properties': {fid: {'type': 'number', 'minimum': 0, 'maximum': 1} for fid in now}}
-    # Keep reasoning short: one call per page has to stay in seconds, not minutes.
-    think = 'low' if model.startswith('gpt-oss') else False
-    body = json.dumps({'model': model, 'stream': False, 'format': schema, 'keep_alive': '10m', 'think': think,
-                       'options': {'temperature': 0, 'num_ctx': 8192},
-                       'messages': [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}]})
-    request = urllib.request.Request(OLLAMA + '/api/chat', body.encode(), {'Content-Type': 'application/json'})
-    with urllib.request.urlopen(request, timeout=1800) as response:
-        reply = json.loads(response.read())
-    answer = json.loads(reply['message']['content'])
+    messages = [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}]
+    answer = _chat_ollama(model, messages, now) if PROVIDER == 'ollama' else _chat_openai(model, messages)
     forecast = {fid: min(1.0, max(0.0, float(answer[fid]))) for fid in now}
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(forecast))
     return forecast
+
+
+def _post(url, body, headers):
+    request = urllib.request.Request(url, json.dumps(body).encode(), {'Content-Type': 'application/json', **headers})
+    with urllib.request.urlopen(request, timeout=1800) as response:
+        return json.loads(response.read())
+
+
+def _chat_ollama(model, messages, now):
+    schema = {'type': 'object', 'required': list(now),
+              'properties': {fid: {'type': 'number', 'minimum': 0, 'maximum': 1} for fid in now}}
+    # Keep reasoning short: one call per page has to stay in seconds, not minutes.
+    think = 'low' if model.startswith('gpt-oss') else False
+    reply = _post(MODEL_URL + '/api/chat', {'model': model, 'stream': False, 'format': schema, 'keep_alive': '10m',
+                                            'think': think, 'options': {'temperature': 0, 'num_ctx': 8192},
+                                            'messages': messages}, {})
+    return json.loads(reply['message']['content'])
+
+
+def _chat_openai(model, messages):
+    """Any OpenAI-compatible chat API: OpenRouter, Together, Groq, Ollama's /v1, and others."""
+    headers = {'Authorization': f'Bearer {API_KEY}'} if API_KEY else {}
+    reply = _post(MODEL_URL + '/chat/completions', {'model': model, 'temperature': 0, 'messages': messages,
+                                                    'response_format': {'type': 'json_object'}}, headers)
+    text = reply['choices'][0]['message']['content']
+    return json.loads(text[text.find('{'):text.rfind('}') + 1])  # tolerate code fences or a preamble
