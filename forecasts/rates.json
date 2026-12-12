@@ -1,0 +1,301 @@
+{
+ "made": "2026-12-12",
+ "method": "trend from 2020-2026",
+ "backtest_skill": 0.199,
+ "facts": [
+  {
+   "id": "c_ai",
+   "group": "content",
+   "statement": "The page text mentions AI or artificial intelligence",
+   "if_false": 0.2371,
+   "if_true": 0.8746
+  },
+  {
+   "id": "c_agent",
+   "group": "content",
+   "statement": "The page text mentions agents",
+   "if_false": 0.1326,
+   "if_true": 0.6181
+  },
+  {
+   "id": "c_assistant",
+   "group": "content",
+   "statement": "The page text mentions a copilot, assistant or chatbot",
+   "if_false": 0.0887,
+   "if_true": 0.6087
+  },
+  {
+   "id": "c_pricing_nav",
+   "group": "content",
+   "statement": "The header or navigation links to pricing",
+   "if_false": 0.0476,
+   "if_true": 0.8947
+  },
+  {
+   "id": "c_docs_nav",
+   "group": "content",
+   "statement": "The header or navigation links to docs",
+   "if_false": 0.0838,
+   "if_true": 0.825
+  },
+  {
+   "id": "c_enterprise",
+   "group": "content",
+   "statement": "The page text mentions enterprise",
+   "if_false": 0.1008,
+   "if_true": 0.8754
+  },
+  {
+   "id": "c_customers",
+   "group": "content",
+   "statement": "The page text mentions customers or case studies",
+   "if_false": 0.105,
+   "if_true": 0.8306
+  },
+  {
+   "id": "c_login",
+   "group": "content",
+   "statement": "The page offers log in or sign in",
+   "if_false": 0.1914,
+   "if_true": 0.8768
+  },
+  {
+   "id": "c_free",
+   "group": "content",
+   "statement": "The page offers something free (free trial, start for free)",
+   "if_false": 0.0981,
+   "if_true": 0.7408
+  },
+  {
+   "id": "c_demo",
+   "group": "content",
+   "statement": "The page asks visitors to book a demo or contact sales",
+   "if_false": 0.0435,
+   "if_true": 0.8574
+  },
+  {
+   "id": "c_open_source",
+   "group": "content",
+   "statement": "The page text mentions open source",
+   "if_false": 0.0464,
+   "if_true": 0.7248
+  },
+  {
+   "id": "c_email_capture",
+   "group": "content",
+   "statement": "The page has an email input field",
+   "if_false": 0.0425,
+   "if_true": 0.6501
+  },
+  {
+   "id": "c_security",
+   "group": "content",
+   "statement": "The page text mentions security or compliance",
+   "if_false": 0.1853,
+   "if_true": 0.867
+  },
+  {
+   "id": "c_community",
+   "group": "content",
+   "statement": "The page text mentions community or Discord",
+   "if_false": 0.2284,
+   "if_true": 0.8493
+  },
+  {
+   "id": "c_changelog",
+   "group": "content",
+   "statement": "The page links to a changelog or what's new",
+   "if_false": 0.0884,
+   "if_true": 0.852
+  },
+  {
+   "id": "c_developers",
+   "group": "content",
+   "statement": "The page text addresses developers, APIs or SDKs",
+   "if_false": 0.0975,
+   "if_true": 0.8806
+  },
+  {
+   "id": "c_mobile_app",
+   "group": "content",
+   "statement": "The page mentions a mobile app (iOS, Android, app stores)",
+   "if_false": 0.0864,
+   "if_true": 0.6693
+  },
+  {
+   "id": "c_newsletter",
+   "group": "content",
+   "statement": "The page mentions a newsletter or subscribing",
+   "if_false": 0.1003,
+   "if_true": 0.7968
+  },
+  {
+   "id": "c_long",
+   "group": "content",
+   "statement": "The page has more than 800 words of visible text",
+   "if_false": 0.2908,
+   "if_true": 0.8591
+  },
+  {
+   "id": "c_templates",
+   "group": "content",
+   "statement": "The page text mentions templates or a marketplace",
+   "if_false": 0.0853,
+   "if_true": 0.7859
+  },
+  {
+   "id": "d_dark_default",
+   "group": "design",
+   "statement": "The page is dark by default",
+   "if_false": 0.0197,
+   "if_true": 0.7418
+  },
+  {
+   "id": "d_dark_support",
+   "group": "design",
+   "statement": "The styles respond to the visitor's dark-mode setting",
+   "if_false": 0.1378,
+   "if_true": 0.8358
+  },
+  {
+   "id": "d_video",
+   "group": "design",
+   "statement": "The page embeds video",
+   "if_false": 0.1113,
+   "if_true": 0.7062
+  },
+  {
+   "id": "d_gradients",
+   "group": "design",
+   "statement": "The styles use gradients in five or more places",
+   "if_false": 0.4088,
+   "if_true": 0.8618
+  },
+  {
+   "id": "d_glass",
+   "group": "design",
+   "statement": "The styles use background blur (frosted glass)",
+   "if_false": 0.237,
+   "if_true": 0.8071
+  },
+  {
+   "id": "d_variable_font",
+   "group": "design",
+   "statement": "The styles use variable fonts",
+   "if_false": 0.1591,
+   "if_true": 0.8967
+  },
+  {
+   "id": "d_grid",
+   "group": "design",
+   "statement": "The styles use CSS grid layout",
+   "if_false": 0.5347,
+   "if_true": 0.9125
+  },
+  {
+   "id": "d_tokens",
+   "group": "design",
+   "statement": "The styles reference design tokens (CSS variables) 100 or more times",
+   "if_false": 0.3874,
+   "if_true": 0.8999
+  },
+  {
+   "id": "d_fluid_type",
+   "group": "design",
+   "statement": "The styles use fluid sizing with clamp()",
+   "if_false": 0.1983,
+   "if_true": 0.663
+  },
+  {
+   "id": "d_round",
+   "group": "design",
+   "statement": "The styles use large corner radii (12px or more)",
+   "if_false": 0.5647,
+   "if_true": 0.8915
+  },
+  {
+   "id": "d_motion",
+   "group": "design",
+   "statement": "The styles define eight or more animations",
+   "if_false": 0.283,
+   "if_true": 0.778
+  },
+  {
+   "id": "d_modern_color",
+   "group": "design",
+   "statement": "The styles use wide-gamut or mixed colours (oklch, color-mix, display-p3)",
+   "if_false": 0.1262,
+   "if_true": 0.7418
+  },
+  {
+   "id": "d_container_queries",
+   "group": "design",
+   "statement": "The styles use container queries",
+   "if_false": 0.1548,
+   "if_true": 0.7866
+  },
+  {
+   "id": "d_has_selector",
+   "group": "design",
+   "statement": "The styles use the :has() selector",
+   "if_false": 0.3125,
+   "if_true": 0.8928
+  },
+  {
+   "id": "d_scroll_motion",
+   "group": "design",
+   "statement": "The styles use scroll-driven animation or view transitions",
+   "if_false": 0.0472,
+   "if_true": 0.722
+  },
+  {
+   "id": "d_serif",
+   "group": "design",
+   "statement": "The styles use a serif typeface somewhere",
+   "if_false": 0.1326,
+   "if_true": 0.7308
+  },
+  {
+   "id": "d_modern_images",
+   "group": "design",
+   "statement": "The page serves AVIF or WebP images",
+   "if_false": 0.168,
+   "if_true": 0.7685
+  },
+  {
+   "id": "d_canvas",
+   "group": "design",
+   "statement": "The page has a canvas element (custom graphics)",
+   "if_false": 0.0326,
+   "if_true": 0.5591
+  },
+  {
+   "id": "d_svg_heavy",
+   "group": "design",
+   "statement": "The page has ten or more inline SVG graphics",
+   "if_false": 0.258,
+   "if_true": 0.9071
+  },
+  {
+   "id": "d_layers",
+   "group": "design",
+   "statement": "The styles use cascade layers",
+   "if_false": 0.0809,
+   "if_true": 0.9659
+  },
+  {
+   "id": "d_sticky",
+   "group": "design",
+   "statement": "The styles use sticky positioning",
+   "if_false": 0.399,
+   "if_true": 0.8438
+  },
+  {
+   "id": "d_aspect_ratio",
+   "group": "design",
+   "statement": "The styles use aspect-ratio",
+   "if_false": 0.3418,
+   "if_true": 0.8718
+  }
+ ]
+}

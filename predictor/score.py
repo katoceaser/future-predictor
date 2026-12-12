@@ -167,6 +167,18 @@ def model_earns_its_place(model):
     return True
 
 
+def write_rates(rates, made):
+    """The trend method as plain numbers: for each fact, the chance it is true two years on, given whether it
+    is true now. Future Mode applies these to any page it reads live, so sites outside pages.json get a forecast too."""
+    board = json.loads((RESULTS / 'backtest.json').read_text())['board']
+    skill = 1 - board[TREND]['all']['brier'] / board['No change (baseline)']['all']['brier']
+    body = {'made': made, 'method': 'trend from 2020-2026', 'backtest_skill': round(skill, 3),
+            'facts': [{'id': fid, 'group': group, 'statement': label,
+                       'if_false': round(rates[fid, 0], 4), 'if_true': round(rates[fid, 1], 4)}
+                      for fid, group, label, _ in FEATURES]}
+    (FORECASTS / 'rates.json').write_text(json.dumps(body, indent=1))
+
+
 def forecast():
     """Predict November 2028 with every method, trained on every transition we have.
     The file is fingerprinted and appended to forecasts/LEDGER.md so it can be marked in 2028 without dispute.
@@ -207,6 +219,7 @@ def forecast():
     path = FORECASTS / f'{today}.json'
     path.write_text(body)
     (FORECASTS / 'latest.json').write_text(body)
+    write_rates(rates, today)
     ledger = FORECASTS / 'LEDGER.md'
     if not ledger.exists():
         ledger.write_text('# Forecast ledger\n\nOne line per forecast file. Commit each line the day it is made; '
