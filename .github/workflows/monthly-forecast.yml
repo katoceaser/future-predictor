@@ -52,6 +52,7 @@ jobs:
           git clone "git@github.com:$REPO.git" public
           mkdir -p public/forecasts && cp forecasts/*.json forecasts/LEDGER.md public/forecasts/
           cp results/scoreboard.md public/scoreboard.md
+          cp pages.json public/pages.json
           cd public
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
