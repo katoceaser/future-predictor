@@ -66,7 +66,13 @@ Users of the extension run nothing: they read the owner's published `forecasts/l
 1. Fork this repo.
 2. In the fork: Settings → Secrets and variables → Actions. Add the secret `PREDICTOR_API_KEY`, and the variables `PREDICTOR_MODEL` (and `PREDICTOR_MODEL_URL` if your provider is not OpenRouter).
 3. Actions tab → "Monthly forecast" → Run workflow, once, to check it. After that it runs on the 1st of each month and commits the forecast.
-4. Point the extension at `https://raw.githubusercontent.com/<you>/<repo>/main/forecasts/latest.json`.
+4. Publish the forecasts where Future Mode can read them (your code can stay private):
+   1. Create an empty **public** repo, for example `<you>/future-predictor-forecasts`.
+   2. Make a key pair: `ssh-keygen -t ed25519 -N "" -f publish-key`.
+   3. In the public repo: Settings → Deploy keys → Add deploy key. Paste `publish-key.pub` and tick "Allow write access".
+   4. In this repo: add the secret `FORECASTS_DEPLOY_KEY` with the contents of `publish-key`, and the variable `FORECASTS_REPO` = `<you>/future-predictor-forecasts`. Then delete both key files.
+   5. Run the workflow once. The public repo gets `forecasts/latest.json`, `forecasts/rates.json`, the ledger, `pages.json` and the scoreboard.
+5. In Future Mode's settings, set "Forecast repository" to `<you>/future-predictor-forecasts`.
 
 **Running it on your own PC instead.** `forecast-monthly.ps1` does the same with a Windows scheduled task; edit the three `PREDICTOR_` lines at its top. Use one or the other, not both, or each month gets two forecasts.
 
