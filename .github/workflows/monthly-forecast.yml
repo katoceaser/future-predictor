@@ -38,3 +38,21 @@ jobs:
           git add forecasts results
           git commit -m "Monthly 2028 forecast $(date +%F)" || echo "nothing new"
           git push
+      # Publishes only the forecast files to a public repo, so the extension can read them while
+      # the code stays private. Skipped unless the variable FORECASTS_REPO (owner/name) is set and
+      # the secret FORECASTS_DEPLOY_KEY holds a deploy key with write access to that repo.
+      - name: Publish the forecast
+        if: ${{ vars.FORECASTS_REPO != '' }}
+        env:
+          DEPLOY_KEY: ${{ secrets.FORECASTS_DEPLOY_KEY }}
+          REPO: ${{ vars.FORECASTS_REPO }}
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/publish && chmod 600 ~/.ssh/publish
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/publish -o StrictHostKeyChecking=accept-new"
+          git clone "git@github.com:$REPO.git" public
+          mkdir -p public/forecasts && cp forecasts/*.json forecasts/LEDGER.md public/forecasts/
+          cp results/scoreboard.md public/scoreboard.md
+          cd public
+          git add -A
+          git commit -m "Forecast $(date +%F)" || echo "nothing new"
+          git push origin HEAD:main
